@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MK Family · Актобе</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script></head>
+<body>
+<header><a class="brand" href="/"><b>MK</b> Family</a>
+<nav><a href="/" id="home">Чат</a><button id="menu">Меню</button><a href="/staff" id="staff">Оператор</a></nav>
+<div class="city"><span>●</span> Актобе <time></time></div></header>
+<main>
+<section id="welcome">
+<div class="eyebrow">8 РЕСТОРАНОВ АКТОБЕ</div>
+<h1>Что хочется <em>сегодня?</em></h1>
+<p>Расскажите о вкусах и бюджете или выберите кухню</p>
+<div class="cards">
+<button data-send="Хочу что-нибудь азиатское"><span>Паназиатская</span>Wok Point</button>
+<button data-send="Хочу донер из Taksim"><span>Турецкая</span>Taksim Fast Food</button>
+<button data-send="Хочу плов из AFSONA"><span>Узбекская</span>AFSONA</button>
+</div>
+<div class="chips"><button>До 5 000 ₸</button><button>На двоих до 7 000 ₸</button><button>Балалар мәзірі</button><button>Без острого</button></div>
+</section>
+<section id="thread" hidden><div class="bar"><strong>MK Family</strong><button id="reset">＋ Новый заказ</button></div><div id="messages" aria-live="polite"></div><div id="choices" class="chips"></div></section>
+<footer>
+<div id="status" role="status"></div>
+<form><button type="button" id="upload" title="Прикрепить аудио" aria-label="Прикрепить аудио">＋</button>
+<input hidden type="file" id="file" accept="audio/*,.ogg,.webm">
+<input id="input" autocomplete="off" maxlength="500" aria-label="Сообщение" placeholder="Напишите сообщение…">
+<button type="button" id="mic" title="Записать голосовое" aria-label="Записать голосовое"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg></button>
+<button id="send" aria-label="Отправить"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button></form>
+<small>Демо · Используйте вымышленные адреса. Оплата имитируется.</small>
+</footer></main>
+<dialog><div class="bar"><h2>Меню</h2><button id="close" aria-label="Закрыть">✕</button></div>
+<input type="search" placeholder="Найти блюдо" id="search"><select aria-label="Ресторан" id="filter"><option value="">Все рестораны</option></select><div id="list"></div></dialog>
+</body></html>

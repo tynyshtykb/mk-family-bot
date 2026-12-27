@@ -1,0 +1,3702 @@
+{
+  "MK001": {
+    "name": "Обед с дурумом",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tila3336-6633-4538-a131-633766333663/___-_2026-12-14T1439.png"
+  },
+  "MK002": {
+    "name": "Сет куриных шашлыков",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tila3639-6536-4436-b962-666235626132/__.png"
+  },
+  "MK003": {
+    "name": "Два бургера и наггетсы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tila3037-3533-4439-b838-376637616133/___-_2026-12-14T1436.png"
+  },
+  "MK004": {
+    "name": "Пицца и наггетсы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tila6262-3564-4838-a566-383735623833/___-_2026-12-14T1437.png"
+  },
+  "MK005": {
+    "name": "Кебаб на двоих",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tila3161-6565-4230-b530-343839333963/___-_2026-12-14T1438.png"
+  },
+  "MK006": {
+    "name": "Чопшиш из баранины",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6665-3434-4561-b839-343161326235/TAKSIM-127_resized.jpg"
+  },
+  "MK007": {
+    "name": "Донер бокс из говядины",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3032-3536-4463-a634-346366356464/3d4a66fa88da157bcd05.png"
+  },
+  "MK008": {
+    "name": "Чикен пилав",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3134-6435-4530-b366-316338323135/___-_2026-10-08T0410.png"
+  },
+  "MK009": {
+    "name": "Донер из курицы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3764-6631-4563-b836-613539346539/___-_2026-10-08T0412.png"
+  },
+  "MK010": {
+    "name": "Чопшиш из курицы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3361-6332-4534-b763-646132326164/94268abada675e431b49.png"
+  },
+  "MK011": {
+    "name": "Изгара кофте",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6266-6335-4361-b565-653561303131/1812b63862f82e03d68d.png"
+  },
+  "MK012": {
+    "name": "Донер микс",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3432-6366-4161-b861-623862316536/___-_2026-10-08T0417.png"
+  },
+  "MK013": {
+    "name": "Донер из говядины",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3462-3265-4635-b863-653439343636/_.jpg"
+  },
+  "MK014": {
+    "name": "Адана кебаб",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3164-3837-4032-b663-373637313936/a4aa955b02bf9116425f.png"
+  },
+  "MK015": {
+    "name": "Дурум бокс",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3336-6637-4538-b935-616264613561/___-_2026-10-08T0425.png"
+  },
+  "MK016": {
+    "name": "Адана дурум",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6634-3939-4730-b966-613866633237/5045172537a131f3a58a.jpg"
+  },
+  "MK017": {
+    "name": "Дурум из говядины",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6532-6337-4062-a136-613132393131/1a87bb2c46ab86498031.png"
+  },
+  "MK018": {
+    "name": "Дурум из курицы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3563-3131-4366-b231-626536623661/77cb43f3308928921f7b.png"
+  },
+  "MK019": {
+    "name": "Спайси дурум из говядины",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6663-6362-4038-b732-346332323462/31c91db07e69ac9ad5e8.png"
+  },
+  "MK020": {
+    "name": "Чиз дурум",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3465-6331-4263-b665-653032336535/0eed771464906bbc9006.png"
+  },
+  "MK021": {
+    "name": "Дурум из курицы со сливочным соусом",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6334-3065-4835-b633-383938633732/5a82e6f86ba35a28e599.png"
+  },
+  "MK022": {
+    "name": "Сэндвич-донер говядина",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6437-3261-4061-b765-303533343337/7a7c73bbe531a0653cb4.png"
+  },
+  "MK023": {
+    "name": "Сэндвич-донер курица",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3761-6437-4666-b461-646334366636/___-_2026-10-08T0440.png"
+  },
+  "MK024": {
+    "name": "Чизбургер",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3165-3666-4966-b133-353134396332/0e2343e25c76ba82694d.png"
+  },
+  "MK025": {
+    "name": "Чикенбургер",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6637-6166-4462-b436-376262616337/___-_2026-10-08T0443.png"
+  },
+  "MK026": {
+    "name": "Пиде из курицы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6464-3936-4332-a638-633265313964/a92a4fe820e5c203be13.png"
+  },
+  "MK027": {
+    "name": "Пиде из говядины",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3462-3966-4432-b336-346238323263/bd1f22fdc8253b286d7e.png"
+  },
+  "MK028": {
+    "name": "Пицца «Roma»",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3531-3464-4163-b665-316434646631/de6590a2c16c951cf837.webp"
+  },
+  "MK029": {
+    "name": "Пицца «Таксим»",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3234-6263-4838-a432-356238613462/17c0172db6948baf98c5.png"
+  },
+  "MK030": {
+    "name": "Пицца «Нью-Йорк»",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6366-6236-4138-b861-336334363030/a24db70d67ebbb0fcce0.png"
+  },
+  "MK031": {
+    "name": "Пиде два сыра",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6662-3865-4537-b139-626539396236/a1f01ecd744ca4ec2db7.png"
+  },
+  "MK032": {
+    "name": "Пицца с курицей карри и грибами TFF",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6631-3931-4135-a465-323964363835/931a86d4677a6d4c5da1.png"
+  },
+  "MK033": {
+    "name": "Пицца «Маргарита»",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6261-6233-4632-b034-393230333837/9e8572bce393ccaddd55.png"
+  },
+  "MK034": {
+    "name": "Суп из чечевицы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6165-6661-4232-b733-656335313230/335fbe91b54c34b8f220.png"
+  },
+  "MK035": {
+    "name": "Куриный бульон с лапшой и яйцом",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3233-3534-4636-b037-643135346639/dd39967dfd4dc47bfb0b.png"
+  },
+  "MK036": {
+    "name": "Салат «Цезарь»",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6232-3533-4464-b630-326664653638/2ad6ac628046a197a24c.png"
+  },
+  "MK037": {
+    "name": "Салат чобан",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6661-3065-4032-b164-396235353962/5a41593b557489e26b39.png"
+  },
+  "MK038": {
+    "name": "Рис паровой",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3134-3631-4362-b332-393132663232/e8a69173f994983ebf8e.png"
+  },
+  "MK039": {
+    "name": "Картофель фри",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3930-6237-4335-a630-663866346566/b93b8f0cb12a47ff11b0.jpg"
+  },
+  "MK040": {
+    "name": "Наггетсы",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3666-3963-4939-b730-623131363837/78eb700e23c6729b9823.png"
+  },
+  "MK041": {
+    "name": "Лепешка",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3432-6330-4533-b134-383661663338/ce0875c673bf1f8cb3ab.png"
+  },
+  "MK043": {
+    "name": "Морс ягодный",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6531-6664-4931-a265-333961343261/___-_2026-10-08T0507.png"
+  },
+  "MK044": {
+    "name": "Айран",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3866-3234-4863-a639-383462386438/___-_2026-10-08T0508.png"
+  },
+  "MK045": {
+    "name": "Спрайт",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3639-6561-4430-b566-326233633831/5095c9a48ead536f8985.jpg"
+  },
+  "MK046": {
+    "name": "Вода Бонаква",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6362-3565-4665-a466-316664333434/776e2557453ee70e0087.jpg"
+  },
+  "MK047": {
+    "name": "Сок Пико",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6264-3133-4636-a131-643830393939/714a85f85e9892006bed.jpg"
+  },
+  "MK048": {
+    "name": "Фанта",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild6539-6537-4531-a661-633932313132/ccf35a0b05303cc2048e.webp"
+  },
+  "MK049": {
+    "name": "Кока-Кола",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3638-3937-4333-b437-366137613532/52a2cdbd38622d8e7b05.webp"
+  },
+  "MK050": {
+    "name": "Фьюз Ти",
+    "restaurant": "Taksim Fast Food",
+    "url": "https://static.tildacdn.pro/tild3766-6439-4331-b331-376234303861/86a627dd11fbcb8584e9.jpg"
+  },
+  "MK051": {
+    "name": "Вок-ланч",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tila6134-3063-4133-b938-636332663764/___-_2026-12-14T1332.png"
+  },
+  "MK052": {
+    "name": "Набор с раменом",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tila3331-3265-4937-a334-366464316161/___-_2026-12-14T1427.png"
+  },
+  "MK053": {
+    "name": "Коробочка с курицей",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tila3535-3433-4637-a262-636537623662/___-_2026-12-14T1430.png"
+  },
+  "MK054": {
+    "name": "Вок на двоих",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tila3762-3564-4861-b637-643435376236/___-_2026-12-14T1431.png"
+  },
+  "MK055": {
+    "name": "Суповое свидание",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tila6166-3932-4261-b137-663065333133/___-_2026-12-14T1432.png"
+  },
+  "MK056": {
+    "name": "Дуэт с курицей",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tila6264-3730-4432-b131-386531633830/___-_2026-12-14T1434.png"
+  },
+  "MK057": {
+    "name": "Том-ям чикен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3633-3232-4133-a435-343430643062/af92aa841ff8bd1fa4ec.png"
+  },
+  "MK058": {
+    "name": "Кацу рамен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6134-6231-4463-b862-383634653564/a42a8e73cc0610e863d4.png"
+  },
+  "MK059": {
+    "name": "Чикен рамен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3838-6162-4833-a266-306130386666/bbde6bb0060c8ed71fb1.png"
+  },
+  "MK060": {
+    "name": "Чиз рамен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6438-3462-4463-a132-363133303065/d5b1d2c6f41f1984388e.png"
+  },
+  "MK061": {
+    "name": "Том-ям",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6464-3334-4531-a565-343065343630/1350ed701a7cb8e4bb38.png"
+  },
+  "MK062": {
+    "name": "Токпокки WP",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3632-3336-4230-b063-316462333333/e2d8127c3861e0704fea.png"
+  },
+  "MK063": {
+    "name": "Жареный рис с курицей",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3863-3631-4936-a336-636533303939/___1.png"
+  },
+  "MK064": {
+    "name": "Воккер",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6361-6633-4536-b664-326130393963/23efce4eb6f5b08e5a61.png"
+  },
+  "MK065": {
+    "name": "Май тай",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3939-6234-4337-b862-343864313333/713edce4ef4b0370e2a2.png"
+  },
+  "MK066": {
+    "name": "Кимчи бейс",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3236-3262-4263-a633-616634643065/82237c24b60750a8f85f.png"
+  },
+  "MK067": {
+    "name": "Токио дрим",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3430-3266-4461-a263-626135316537/d8e31d6a327448d66059.png"
+  },
+  "MK068": {
+    "name": "Сомян",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3264-3534-4437-b530-376430653230/82690e7710556fcf06cd.png"
+  },
+  "MK069": {
+    "name": "Фунчоза",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3964-3738-4261-b937-613531356262/ecb9a0f72fc25ba89a54.png"
+  },
+  "MK070": {
+    "name": "Жареный рис с говядиной",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6161-3138-4065-a334-373066653865/f85055e37dd6c422e66b.png"
+  },
+  "MK071": {
+    "name": "Кебаб из баранины",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6464-6465-4637-b062-333036643338/6d40fe30024a652bbbe1.png"
+  },
+  "MK072": {
+    "name": "Кебаб из курицы",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3566-3434-4335-a465-333163336334/d97f4715b66df7695a98.jpg"
+  },
+  "MK073": {
+    "name": "Пицца пепперони",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6638-3961-4166-a430-666539326331/aa460670d9132b78250c.png"
+  },
+  "MK074": {
+    "name": "Пицца «Цезарь»",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6664-6431-4232-b633-316433393463/6cff1d38740d2cd01fc0.png"
+  },
+  "MK075": {
+    "name": "Пицца «Маргарита»",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3033-6630-4630-b364-383766653465/106c19a92513dba4e9dd.png"
+  },
+  "MK076": {
+    "name": "Хани бата чикен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3262-3536-4865-a234-303863333732/17a9a7653f41342a4c3a.png"
+  },
+  "MK077": {
+    "name": "Яннём чикен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6131-3961-4533-b965-623636383732/f2ac8e596c9db1444dd2.png"
+  },
+  "MK078": {
+    "name": "Свит чили чикен",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6238-3561-4936-a166-316530353130/b4241a43848ee486c126.png"
+  },
+  "MK079": {
+    "name": "Чикен ролл",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3036-3937-4330-b230-663837306239/e365f029283ee1236283.png"
+  },
+  "MK080": {
+    "name": "Чизбургер",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6165-3865-4137-b730-303761623162/ba66f7fc1e997cd35fed.png"
+  },
+  "MK081": {
+    "name": "Чикенбургер",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3637-3239-4230-b461-666561353036/327c7a4c6d82ac46e55d.png"
+  },
+  "MK082": {
+    "name": "Биф ролл",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3663-6436-4561-b636-643437313438/5d74893bbadfd4dd7228.png"
+  },
+  "MK083": {
+    "name": "Онигири с лососем WP",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3463-3865-4532-a230-376263633536/b04e50918bb82baa0d0b.png"
+  },
+  "MK084": {
+    "name": "Онигири с курицей WP",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3463-3865-4532-a230-376263633536/b04e50918bb82baa0d0b.png"
+  },
+  "MK085": {
+    "name": "Вулкан",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3032-3639-4031-a639-393734626266/9a415e973fdd77593a3c.png"
+  },
+  "MK086": {
+    "name": "Жареный «Цезарь»",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6633-3564-4862-a165-643137653838/9868dfc6471e3086e2c2.png"
+  },
+  "MK087": {
+    "name": "Голливуд",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6235-6166-4735-b763-373531353737/41dc72c2b1ae51612533.png"
+  },
+  "MK088": {
+    "name": "Онигири краб-крем",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3463-3865-4532-a230-376263633536/b04e50918bb82baa0d0b.png"
+  },
+  "MK089": {
+    "name": "Поцелуи гейши",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3730-3166-4037-b433-643338336165/7f4efbba744dcfab74e8.png"
+  },
+  "MK090": {
+    "name": "Филадельфия",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3030-6637-4965-b036-303366303539/a68f06c9aff1218f7de6.png"
+  },
+  "MK091": {
+    "name": "Краб-крем ролл",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6462-3330-4037-b239-636662613538/a082ca2c04ee2707c2a7.png"
+  },
+  "MK092": {
+    "name": "Жареная «Филадельфия»",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6366-6330-4137-b661-373264373337/_.png"
+  },
+  "MK093": {
+    "name": "Спрайт",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6230-6463-4338-a337-383861376336/ee209905c44767cb8b72.webp"
+  },
+  "MK094": {
+    "name": "Фьюз Ти",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6234-6164-4734-a437-323035626438/ca0a13735fa305f07b5a.webp"
+  },
+  "MK095": {
+    "name": "Сок Пико",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3036-6238-4663-b463-313963656636/cd9c551b17287e284724.png"
+  },
+  "MK096": {
+    "name": "Вода Бонаква",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3264-3734-4133-b038-663232363166/86503050cc3c0f7df14e.png"
+  },
+  "MK097": {
+    "name": "Фанта",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6539-6537-4531-a661-633932313132/ccf35a0b05303cc2048e.webp"
+  },
+  "MK098": {
+    "name": "Кока-Кола",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3638-3937-4333-b437-366137613532/52a2cdbd38622d8e7b05.webp"
+  },
+  "MK099": {
+    "name": "Лепешка",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6162-6562-4636-b236-313732323336/bea35ef5162d4eec2edd.jpg"
+  },
+  "MK100": {
+    "name": "Картофель фри",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3239-3165-4264-b861-363964313234/a549363446636dbb46aa.png"
+  },
+  "MK101": {
+    "name": "Соус сырный",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild6166-3566-4836-b762-393733626631/ed388a3d6d40bd91eb08.jpg"
+  },
+  "MK102": {
+    "name": "Соус томатный",
+    "restaurant": "Wok Point",
+    "url": "https://static.tildacdn.pro/tild3362-3938-4266-b534-646465333462/dce40f34b203f851802e.png"
+  },
+  "MK103": {
+    "name": "Кацу бургер",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild6561-3632-4636-b639-363962623131/___2.png"
+  },
+  "MK104": {
+    "name": "Чикен кебаб (с жареным рисом)",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3237-6666-4534-b038-393637393364/b4fc6217367ecfc9729a.png"
+  },
+  "MK105": {
+    "name": "Чикен шницель (с жареным рисом)",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3265-3338-4862-a664-623431383362/7facacd5f50fc09d4030.png"
+  },
+  "MK106": {
+    "name": "Кебаб с фри",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3664-6638-4465-a132-633063303530/___3.png"
+  },
+  "MK107": {
+    "name": "Шницель с фри",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3738-6639-4231-b233-626362636664/d4281aa8e6c5a7f11248.png"
+  },
+  "MK108": {
+    "name": "Ролл «Цезарь» темпура",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild6331-6131-4032-a131-383064366538/1c0e0fc781cb76ddd127.png"
+  },
+  "MK109": {
+    "name": "Ролл «Америка»",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3866-6363-4938-a135-653463663565/9e3da224c9881f0719df.png"
+  },
+  "MK110": {
+    "name": "Ролл «Филадельфия»",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3961-3161-4230-a630-616436303231/f97786510e5c8fe61fd8.png"
+  },
+  "MK111": {
+    "name": "Ролл «Филадельфия» жареная",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild6434-3865-4363-b939-633637343036/616236372db57dcdfa74.jpg"
+  },
+  "MK112": {
+    "name": "Ролл «Цезарь»",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3334-3239-4631-b638-633134383362/ed89b35d169fcca9638a.jpg"
+  },
+  "MK113": {
+    "name": "Ролл «Чикен лава»",
+    "restaurant": "Friday",
+    "url": "https://static.tildacdn.pro/tild3733-3862-4631-a161-643034366530/0003b8677f5cfff874b2.jpg"
+  },
+  "MK114": {
+    "name": "ДРАНИКИ ИЗ КАРТОФЕЛЯ С ЛОСОСЕМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3637-6135-4130-b936-363031613664/39a0ad3b74b491d6b22b.png"
+  },
+  "MK115": {
+    "name": "ЗАВТРАК НА СКОВОРОДЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3532-3838-4930-b265-666537643731/f956816536153e2c9b63.png"
+  },
+  "MK116": {
+    "name": "ЗАВТРАК НАН ПАНКЕЙК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3839-3435-4466-b130-623432656134/6cbbf098f39d45284ca2.png"
+  },
+  "MK117": {
+    "name": "ЗАВТРАК С ГРЕНКАМИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6138-3533-4237-b665-653661356239/4994510b89a26cc56344.png"
+  },
+  "MK118": {
+    "name": "КЛАССИЧЕСКИЙ ОМЛЕТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3735-3830-4464-a562-303864323462/de8c75441b4cbc5d0c35.png"
+  },
+  "MK119": {
+    "name": "МЕНЕМЕН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3534-3037-4334-b837-323561346334/452153cc1c01d31f94bf.png"
+  },
+  "MK120": {
+    "name": "МЕНЕМЕН С КОЛБАСОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3732-3738-4264-a134-343231633863/___5.png"
+  },
+  "MK121": {
+    "name": "МЕНЕМЕН С СЫРОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6438-3536-4431-b732-303331303434/___6.png"
+  },
+  "MK122": {
+    "name": "МЕНЕМЕН С ЯЙЦОМ ПАШОТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6437-6566-4930-a330-386535313031/IMG_1822_resized.jpg"
+  },
+  "MK123": {
+    "name": "МЫХЛАМА С КОЛБАСОЙ И С СИМИТОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3561-3764-4232-b432-316533643436/b62aa0f66f24b2b49e91.png"
+  },
+  "MK124": {
+    "name": "ОМЛЕТ С ГРИБАМИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3735-3830-4464-a562-303864323462/de8c75441b4cbc5d0c35.png"
+  },
+  "MK125": {
+    "name": "ОМЛЕТ С ПЕППЕРОНИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6363-3266-4866-b236-303561303263/b36d8d2d75ccc3f99c1a.png"
+  },
+  "MK126": {
+    "name": "ОМЛЕТ С СЫРОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3735-3830-4464-a562-303864323462/de8c75441b4cbc5d0c35.png"
+  },
+  "MK127": {
+    "name": "ПАПИН ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6630-6361-4263-b236-393564356139/_____.png"
+  },
+  "MK128": {
+    "name": "СКАНДИНАВСКИЙ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6565-3562-4439-a436-316138363536/2e3fa834-5a4a-4d7c-a.png"
+  },
+  "MK129": {
+    "name": "СПОРТ ОМЛЕТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3865-6161-4433-a230-306538633236/0c210f83ff532e51f21c.png"
+  },
+  "MK130": {
+    "name": "СРЕДИЗЕМНОМОРСКИЙ ОМЛЕТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3331-3736-4138-a232-643035633232/2a356af1c67c6f8b354d.png"
+  },
+  "MK131": {
+    "name": "ТУРЕЦКИЙ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3565-3430-4364-b763-613566346436/___8.png"
+  },
+  "MK132": {
+    "name": "ФИТ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3163-3034-4562-b235-653836613730/ad218c15825f1199e4d6.png"
+  },
+  "MK133": {
+    "name": "ЧИЛБЫР БОУЛ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3262-3434-4765-b763-393965343238/a200b5f809c8e20e378b.png"
+  },
+  "MK134": {
+    "name": "ЯИЧНИЦА КАУРМА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3539-3435-4264-b362-393534346334/c92dbd55ac5f2162b3e4.webp"
+  },
+  "MK135": {
+    "name": "ЯИЧНИЦА СКРЭМБЛ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6433-3162-4132-a630-363364643234/4ef44087f2da5780096d.png"
+  },
+  "MK136": {
+    "name": "ВАФЛИ ИЗ КАБАЧКОВ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3532-3761-4163-b335-396534613763/ab07a0cc38dd6723f213.png"
+  },
+  "MK137": {
+    "name": "АНГЛИЙСКИЙ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6333-6364-4461-b834-336663366330/799121bb2f134db84f34.png"
+  },
+  "MK138": {
+    "name": "АМЕРИКАНСКИЙ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6539-6264-4565-b633-393334306561/___9.png"
+  },
+  "MK139": {
+    "name": "СТАМБУЛЬСКИЙ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3331-3735-4938-b464-343139613738/___68.png"
+  },
+  "MK140": {
+    "name": "ИСПАНСКИЙ ОМЛЕТ С ГОВЯДИНОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3563-6132-4261-a636-366436653536/IMG_0371_resized.jpg"
+  },
+  "MK141": {
+    "name": "ГРУЗИНСКИЙ ЗАВТРАК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6333-3962-4363-b762-646662343761/230fe8328eedf0348d6b.png"
+  },
+  "MK142": {
+    "name": "ШОКОЛАДНЫЕ МИНИ КРУАССАНЫ С МОЛОКОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3361-3561-4936-a265-613530333134/8cb61796a5145928d69f.png"
+  },
+  "MK143": {
+    "name": "ДУБАЙСКИЕ ВАФЛИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3936-3832-4863-a265-336438383631/fdabc92b15d9a4d6e8c3.png"
+  },
+  "MK144": {
+    "name": "ДУБАЙСКИЙ КРУАССАН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6538-6461-4232-b537-653766616336/07fd74938fc1f68d2eb4.png"
+  },
+  "MK145": {
+    "name": "ЗАВТРАК ДЛЯ ЗДОРОВЬЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3231-6137-4264-a631-656536336261/_____.png"
+  },
+  "MK146": {
+    "name": "КРУАССАН С ЯГОДАМИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3161-6331-4262-b735-653461313565/0f2368e90142d3eb17ce.jpg"
+  },
+  "MK147": {
+    "name": "СЫРНИКИ КЛАССИК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3837-6636-4262-b264-373132326233/d45ab7bbdb618563860c.png"
+  },
+  "MK148": {
+    "name": "ШОКОЛАДНЫЙ КРУАССАН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6265-3137-4934-a430-623564356337/7462ee071590eb087975.jpg"
+  },
+  "MK149": {
+    "name": "ШОКОЛАДНЫЙ ПАНКЕЙК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3363-3934-4032-b534-333332653030/8e90e24a-9e49-4775-9.png"
+  },
+  "MK150": {
+    "name": "МОЛОЧНЫЕ МИНИ КРУАССАНЫ С ЛЕСНЫМИ ЯГОДАМИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6566-6263-4664-b139-646238323739/30b61700208a904f70e1.png"
+  },
+  "MK151": {
+    "name": "ПАНКЕЙК С ЯГОДНЫМ ДЖЕМОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3635-6564-4933-b032-306130323165/____.png"
+  },
+  "MK152": {
+    "name": "МАКОВЫЕ СЫРНИКИ С КРЕМ-ЧИЗОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6230-6133-4834-b739-663736313862/e1fb04d5dff0c1992911.png"
+  },
+  "MK153": {
+    "name": "ШОКОЛАДНЫЕ СЫРНИКИ С МАНГО",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3736-3363-4637-b266-346465313965/b118561cb014d6465abc.png"
+  },
+  "MK154": {
+    "name": "АСАИ БОУЛ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3266-3933-4261-a166-306465383330/6f50abd6f548015a07ef.jpg"
+  },
+  "MK155": {
+    "name": "ГРАНОЛА БОУЛ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6631-6639-4637-b930-346234663138/___11.png"
+  },
+  "MK156": {
+    "name": "КАША РИСОВАЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6438-6234-4561-b631-393164666333/_____.png"
+  },
+  "MK157": {
+    "name": "ОВСЯНКА С ГРАНОЛОЙ И С БАНАНОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6335-3733-4634-a634-626430623565/3511708950f3bff641f9.png"
+  },
+  "MK158": {
+    "name": "МЕЗЕ СЕТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3266-6662-4334-b339-656661393931/1726ae08-4b49-4c6e-8.png"
+  },
+  "MK159": {
+    "name": "ФИШ ЭНД ЧИПС",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6239-3930-4831-a262-346365626230/a39612628365433ac676.png"
+  },
+  "MK160": {
+    "name": "ЧИКЕН ЭНД ЧИПС",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6466-3731-4935-a261-396635356666/ca13408e-8c07-4b86-8.png"
+  },
+  "MK161": {
+    "name": "КОПОГЛУ МЕЗЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6562-3536-4631-b837-393961633839/bb67bc0c4a5dc7d52ebe.webp"
+  },
+  "MK162": {
+    "name": "МЕЗЕ ХУМУС",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3232-3161-4232-b433-376234613862/9836fb5fcc319232a5d1.png"
+  },
+  "MK163": {
+    "name": "МЕЗЕ С ЯБЛОКОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3533-6561-4661-a239-313761663566/08e8a7017db7a05677ac.png"
+  },
+  "MK164": {
+    "name": "МЕЗЕ ЧЕРКЕЗ С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3434-6664-4530-b636-343563366234/a19bba83b9cd085961f8.png"
+  },
+  "MK165": {
+    "name": "САЛАТ СО СТРАЧАТЕЛЛОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6238-6134-4939-a432-616630316131/9dad16738a2a5e849b71.png"
+  },
+  "MK166": {
+    "name": "ТРОПИЧЕСКИЙ САЛАТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3630-6638-4661-a366-356363343739/3d4e782451399b6fc7e6.jpg"
+  },
+  "MK167": {
+    "name": "САЛАТ С ЛОСОСЕМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3936-3033-4331-a132-326530313239/6d69eeea6c110ce9e9b2.png"
+  },
+  "MK168": {
+    "name": "САЛАТ БАКЛАЖАН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3866-3037-4265-b630-343433643764/bd8c101cdc0b7e3be3e4.png"
+  },
+  "MK169": {
+    "name": "САЛАТ КРИСПИ ЧИКЕН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6434-3036-4465-a163-313631653936/c6fe2d50-e868-47d0-9.png"
+  },
+  "MK170": {
+    "name": "САЛАТ ИЗ ТОМАТОВ С СУМАХОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3536-3963-4930-b830-613832613033/33cc7c2e04cb44d4ce84.png"
+  },
+  "MK171": {
+    "name": "САЛАТ ЦЕЗАРЬ С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6134-6161-4665-b836-373835663066/73fa3af08d26621e47d5.png"
+  },
+  "MK172": {
+    "name": "СУП ЧЕЧЕВИЧНЫЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3339-3630-4265-b834-313632326132/0148afcea57e94d055f2.jpg"
+  },
+  "MK173": {
+    "name": "РАМЕН С ГОВЯДИНОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3664-3639-4532-b662-393561653133/49a55878c94e008752d3.jpg"
+  },
+  "MK174": {
+    "name": "ГУЛЯШ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3138-6162-4934-a630-393763306435/002cb02cd240464465d4.jpg"
+  },
+  "MK175": {
+    "name": "ГЕРДАН СУП",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3937-6238-4730-a165-383163306563/5696dc60486fbdbc6eea.png"
+  },
+  "MK176": {
+    "name": "СУП КУРИНЫЙ С ЛАПШОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3734-3132-4631-b264-653338396233/330ce3f33357f187df05.jpg"
+  },
+  "MK177": {
+    "name": "ГРИБНОЙ СУП",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3666-6535-4134-b861-613162663534/bb0f312ef68efa35765d.webp"
+  },
+  "MK178": {
+    "name": "БОУЛ С СЕМГОЙ В ТЕРИЯКИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3333-3336-4738-b564-363932326164/512d9bc2ef09572dac41.jpg"
+  },
+  "MK179": {
+    "name": "БОУЛ С ХРУСТЯЩЕЙ КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3334-3165-4161-b638-363063646437/3bea4b38-72c5-489c-9.png"
+  },
+  "MK180": {
+    "name": "АМЕРИКАН БОУЛ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3530-3162-4534-b330-613361633233/f01b56df097eac8584d3.png"
+  },
+  "MK181": {
+    "name": "БОУЛ СВИТ ЧИЛИ С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6666-3662-4430-b430-366236313962/7b6123d8c3c20e5126e8.png"
+  },
+  "MK182": {
+    "name": "ПИЦЦЕТА С ГРУШЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3238-3034-4730-b463-343536623361/pizza_1000x1000.jpg"
+  },
+  "MK183": {
+    "name": "ПИЦЦЕТА 5 СЫРОВ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3631-3039-4664-b365-623636626633/edf00943-b453-4500-9.png"
+  },
+  "MK184": {
+    "name": "ПИЦЦЕТА КАБУРГА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6566-3031-4234-b764-316534346234/d98e0414cf386f904e28.jpg"
+  },
+  "MK185": {
+    "name": "ПИЦЦЕТА МАРГАРИТА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6137-3434-4439-a162-373239373532/798d64b6d58510ff3128.png"
+  },
+  "MK186": {
+    "name": "ПИЦЦЕТА ПЕППЕРОНИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6630-3337-4234-b434-393961353064/2d68ae89ce373de833de.jpg"
+  },
+  "MK187": {
+    "name": "ПИЦЦЕТА РОБЕСПЬЕР",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3864-6362-4632-a133-336133396336/cb6e4fde-b8f2-4c39-8.png"
+  },
+  "MK188": {
+    "name": "ПИЦЦА ЧИЗБУРГЕР",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6136-3835-4531-b265-363137616463/56e23d1c0c080a239a90.png"
+  },
+  "MK189": {
+    "name": "ПИЦЦА ПЕПЕРОНИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6436-3835-4330-a463-386438386533/___-_2026-11-06T2256.png"
+  },
+  "MK190": {
+    "name": "ПИЦЦА С КУРИЦЕЙ И ГРИБАМИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3930-3634-4434-a137-616537633738/b335367636ff98004f84.png"
+  },
+  "MK191": {
+    "name": "РАВИОЛЛИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3539-6330-4136-b930-356137396165/791af3c7f4226f1f2731.png"
+  },
+  "MK192": {
+    "name": "ЛАЗАНЬЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6235-6135-4765-a337-633161323434/a48917613f7705dd4de5.jpg"
+  },
+  "MK193": {
+    "name": "ФЕТУЧИНИ АЛЬФРЕДО",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3534-6362-4739-b066-346634386534/ce75dde727bccad26106.jpg"
+  },
+  "MK194": {
+    "name": "ФЕТУЧИНИ КЕФТЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3131-3030-4231-b364-366631343237/ce50567d1461d0b90ffe.png"
+  },
+  "MK195": {
+    "name": "ЖАРЕННЫЙ РИС С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3034-6537-4336-a661-323136656636/d8502d9ae509cdcd6e69.png"
+  },
+  "MK196": {
+    "name": "ЖАРЕННЫЙ РИС С ГОВЯДИНОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6263-6136-4436-b562-666436653432/e5d5b8d41cc677d9fe77.png"
+  },
+  "MK197": {
+    "name": "УДОН С КУРИЦЕЙ И С ОВОЩАМИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3730-3766-4766-b232-626363646466/f9b1d28b750a1ef451ef.png"
+  },
+  "MK198": {
+    "name": "УДОН С ТЕЛЯТИНОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6630-3433-4333-a538-393635346366/8eeb77f858fb96bc21b0.jpg"
+  },
+  "MK199": {
+    "name": "СМЭШ БУРГЕР КЛАССИК",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3362-6534-4636-a532-633933636634/8f8220b08ed0ed7d8264.png"
+  },
+  "MK200": {
+    "name": "СМЭШ БУРГЕР С ТОМАТОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3362-6534-4636-a532-633933636634/8f8220b08ed0ed7d8264.png"
+  },
+  "MK201": {
+    "name": "МОНСТР БУРГЕР",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6330-3432-4831-a138-303132346665/dc09ef70c3602860062a.jpg"
+  },
+  "MK202": {
+    "name": "НАН БУРГЕР",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3736-3936-4330-b937-373163623732/c91ae60a9edb987bc504.jpg"
+  },
+  "MK203": {
+    "name": "КРИСПИ БУРГЕР С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3235-6337-4133-b131-303064353431/dcb1b5b0ae7780db37e9.png"
+  },
+  "MK204": {
+    "name": "ФИШБУРГЕР С СУДАКОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3065-6161-4961-b766-396132356262/e69882a63a817e7ec4b6.png"
+  },
+  "MK205": {
+    "name": "MIX КРУАССАН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3138-3236-4037-b464-316239313835/88ebc78bcec2f73479c9.jpg"
+  },
+  "MK206": {
+    "name": "КРУАССАН ФРАНКФУРТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3237-6463-4134-a461-306534303037/c8b8f11eb4df8a0e58b6.jpg"
+  },
+  "MK207": {
+    "name": "КРУАССАН С ЛОСОСЕМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3437-6665-4138-a661-666461326635/bcd9eb965f0e5f64dcff.jpg"
+  },
+  "MK208": {
+    "name": "КРУАССАН БЕНЕДИКТ С АВОКАДО",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3734-3230-4566-a565-643462373731/___70.png"
+  },
+  "MK209": {
+    "name": "БРИОШЬ-СЭНДВИЧ С ГОВЯДИНОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6335-3238-4366-b562-316231366533/0abb8ec89ab357dba72e.png"
+  },
+  "MK210": {
+    "name": "БРИОШЬ-СЭНДВИЧ С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3938-6165-4163-b233-313130383039/75d72afe1091e0f19691.png"
+  },
+  "MK211": {
+    "name": "ДУРУМ С ГОВЯДИНОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3039-6139-4034-b362-393935663832/c79c241e2df6ebf77cf7.png"
+  },
+  "MK212": {
+    "name": "ДУРУМ С КУРИЦЕЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3636-6130-4939-a332-613236303839/84d49ec03696171ea66a.png"
+  },
+  "MK213": {
+    "name": "СЭНДВИЧ ИЗ ВАФЛИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3730-3036-4536-b063-303633303261/361f50eaf11970eb0e21.png"
+  },
+  "MK214": {
+    "name": "МЭРИ МИ ЧИКЕН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3439-3364-4663-b961-646266633965/__-___.png"
+  },
+  "MK215": {
+    "name": "НАН СТАЙЛ ЛЮЛЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3036-6337-4136-b064-373331343735/47b7c77489603a5f1ec9.jpg"
+  },
+  "MK216": {
+    "name": "РЕД ДРЕЙСИНГ СОУС МИТБОЛ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3638-3361-4436-a431-333634386637/____.png"
+  },
+  "MK217": {
+    "name": "РОТОЛО ИЗ ЛОСОСЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3635-3936-4436-b566-346133336235/40f06732209c4d81b011.jpg"
+  },
+  "MK218": {
+    "name": "СТЕЙК ИЗ СЕМГИ СО ШПИНАТОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3264-3963-4632-b732-323138303863/37c509572eaf1da299d3.png"
+  },
+  "MK219": {
+    "name": "ИСВЕЧ КОФТЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6363-6562-4431-a566-306663633662/ac6d3e9cc2bf022fe494.jpg"
+  },
+  "MK220": {
+    "name": "КУРИНОЕ РОТОЛО",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3864-3035-4064-b165-336332666631/6b673dbf3c30da3dc491.jpg"
+  },
+  "MK221": {
+    "name": "КУРИНОЕ ФРИКАСЕ С ГРАТЕНОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6336-3035-4834-a664-623731346464/6aec0dc17a67970cd459.webp"
+  },
+  "MK222": {
+    "name": "ВЕНСКИЙ ШНИЦЕЛЬ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6463-3466-4062-a632-333562383937/4d00df32b7d60da5d21c.jpg"
+  },
+  "MK223": {
+    "name": "КУРИЦА ТОМ ЯМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6533-3064-4838-b136-626635346337/bed46f2a0b6910bc936f.jpg"
+  },
+  "MK224": {
+    "name": "КОРЕЙКА ЯГНЕНКА НА ГРИЛЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3863-6162-4833-a333-356636616535/75345c70a1285c92b54c.png"
+  },
+  "MK225": {
+    "name": "ШАШЛЫК ИЗ СЕМГИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3734-6465-4531-b130-383434626534/d3973f81e55c990a49d7.png"
+  },
+  "MK226": {
+    "name": "СЕМГА В СЛИВОЧНОМ СОУСЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3861-3235-4435-b039-306436376463/59783d85f5845105d1dc.png"
+  },
+  "MK227": {
+    "name": "ШАШЛЫЧКИ ИЗ КУРИЦЫ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3536-3135-4439-b930-346131643738/56c7fe56c07e121befc2.png"
+  },
+  "MK228": {
+    "name": "КРЕВЕТКИ КАТАИФ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3031-6166-4932-a564-623161363962/3f6efb7e8cafe0ad3491.png"
+  },
+  "MK229": {
+    "name": "ИНЧИК ИЗ ЯГНЕНКА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3262-6339-4162-a539-653231343164/a297e99fec5ca30b6dad.png"
+  },
+  "MK230": {
+    "name": "КЕФТЕ С МОЦАРЕЛЛОЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6230-3261-4761-b364-663734616434/ad78387462e4380d526a.png"
+  },
+  "MK231": {
+    "name": "ИСКАНДЕР КЕФТЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3765-3035-4365-a663-613938393138/40f6236a12a72a8e8434.png"
+  },
+  "MK232": {
+    "name": "МИНИ-ПИЦЦЫ ДУО",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3038-3366-4637-a164-386563356165/59d5402adc173be57646.png"
+  },
+  "MK233": {
+    "name": "МИНИ БУРГЕР",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3038-3330-4434-a331-646134303430/4b5dcf604f74e7839032.png"
+  },
+  "MK234": {
+    "name": "МИШКИ БАРНИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6635-6335-4162-a438-353734396464/fadd7a7b3feb4940ed06.png"
+  },
+  "MK235": {
+    "name": "ДЕТСКИЕ КОТЛЕТЫ С ПЮРЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3839-3935-4836-b761-616234363764/e9a391c716a613c664c2.png"
+  },
+  "MK236": {
+    "name": "ЦЫПЛЯТА ТВИТИ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3831-6561-4538-b964-613732336663/214ac105e3608894b63b.png"
+  },
+  "MK237": {
+    "name": "ДЕТСКИЙ МИНИ БУРГЕР",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6162-3539-4637-b264-356165626530/f4d9709805df25c206f3.png"
+  },
+  "MK238": {
+    "name": "КРУАССАН МИНДАЛЬНЫЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3865-6335-4430-b064-623138333537/a64395a5ed2435411c57.png"
+  },
+  "MK239": {
+    "name": "УЛИТКА МАКОВАЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3337-6262-4430-b031-303133373061/e0a5aac84f964fa3fa26.png"
+  },
+  "MK240": {
+    "name": "БОРЕК С ФАРШОМ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6165-6561-4164-b739-393433366234/44791ed93925ffe4af75.png"
+  },
+  "MK241": {
+    "name": "СИМИТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3130-3162-4437-b263-313637306530/38106fe11e3eb1881e2a.png"
+  },
+  "MK242": {
+    "name": "НАЦИОНАЛЬНЫЙ АТА НАН",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6231-3831-4534-a264-653731636433/8800f5b8e5771fb90e4a.png"
+  },
+  "MK243": {
+    "name": "ПАХЛАВА ДЖАВИС САРМА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3737-3932-4830-a539-653763636631/70e1a7dde126c5423e99.png"
+  },
+  "MK244": {
+    "name": "ЧИЗКЕЙК ВАНИЛЬНЫЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6231-6234-4335-a362-346263386665/7e38272b2dbe68dde1c2.png"
+  },
+  "MK245": {
+    "name": "ЧИЗКЕЙК МАЛИНА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6531-3035-4532-b663-303361306434/8e5faa23203a0eb2bcd4.png"
+  },
+  "MK246": {
+    "name": "ПАХЛАВА ФИСТАШКОВАЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3562-3434-4631-b536-633136643732/16468aad9f539f86463c.png"
+  },
+  "MK247": {
+    "name": "ФИСТАШКА РУЛЕТ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6236-3630-4338-b361-393531653665/f6e5b71c4422b87adbad.png"
+  },
+  "MK248": {
+    "name": "МАЛИНА МАКАРУНС",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3032-3264-4166-b631-633464643834/37f92524f1922847547d.png"
+  },
+  "MK249": {
+    "name": "МАЛАГА",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3262-6261-4964-a434-636631346635/68eeea5084b66e64ffff.png"
+  },
+  "MK250": {
+    "name": "ЯГОДНЫЙ РАЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3564-3966-4939-b832-333333333230/dff7b910fc597a7b7ad0.png"
+  },
+  "MK251": {
+    "name": "ЛИМОНАД МЯТНО-ЯБЛОЧНЫЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6132-3462-4134-b633-313032616333/d4af13799e846c476932.png"
+  },
+  "MK252": {
+    "name": "ЛИМОНАД МАНГО МАРАКУЙЯ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6131-3135-4531-a239-323866363935/a7fe796092ca76edf803.png"
+  },
+  "MK253": {
+    "name": "ЛИМОНАД ПУНШ ЯГОДНЫЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6134-6331-4537-b065-663166333131/2399dcca824b985a6319.png"
+  },
+  "MK254": {
+    "name": "ЛИМОНАД МОХИТО",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3339-6634-4431-b537-633537386232/b6c5a44094ab6dec6227.png"
+  },
+  "MK255": {
+    "name": "ЛИМОНАД ТРОПИЧЕСКИЙ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild6431-6363-4564-b161-373536623639/74983f4f31262599f1a7.png"
+  },
+  "MK256": {
+    "name": "ЛИМОНАД ЮДЗУ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3363-6234-4031-a133-336439376166/0cbe10f2ce72556fec7e.png"
+  },
+  "MK257": {
+    "name": "СОК ПИКО В АССОРТИМЕНТЕ",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tild3438-3432-4638-a531-363733306265/802c37c350f3b9284381.jpg"
+  },
+  "MK258": {
+    "name": "Комбо на одного",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila3464-3364-4537-b434-346636633161/IMG_3096.JPG"
+  },
+  "MK259": {
+    "name": "Комбо с дурумом",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6462-6636-4535-b631-663037386264/IMG_3095.JPG"
+  },
+  "MK260": {
+    "name": "Комбо на компанию",
+    "restaurant": "NAN Cakes&Bakes",
+    "url": "https://static.tildacdn.pro/tila6537-3132-4535-b666-396231613938/IMG_3109.JPG"
+  },
+  "MK261": {
+    "name": "Мясное ассорти",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tila3437-3532-4765-b366-383339643035/b1a08230-c178-11f1-8.webp"
+  },
+  "MK262": {
+    "name": "Овощное ассорти",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tila6365-3735-4863-a634-333535626166/b1a1ac14-c178-11f1-8.webp"
+  },
+  "MK263": {
+    "name": "Соленья ассорти",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tila3333-6335-4235-a261-633762376365/b1a2e39a-c178-11f1-8.webp"
+  },
+  "MK264": {
+    "name": "Салат «Чиройлик»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6362-3665-4464-b432-393035356266/13d71aa6bbf62a1cb33d.jpg"
+  },
+  "MK265": {
+    "name": "Салат «Сарбон»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6438-3966-4830-a239-333730336435/92c087f1564999c7c175.jpg"
+  },
+  "MK266": {
+    "name": "Салат со свеклой",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3562-3662-4739-b439-313863323033/1ad02407806fed6f4728.jpg"
+  },
+  "MK267": {
+    "name": "Салат «Гузаль»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3536-6631-4665-b333-643063326336/1516f4daa59cca2904c6.jpg"
+  },
+  "MK268": {
+    "name": "Салат «Султан»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6639-6632-4138-b931-663535666266/c4624757b93690254ff7.jpg"
+  },
+  "MK269": {
+    "name": "Салат «Смак»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3730-3638-4131-a530-396139653933/fb96599dee1b9c8ae878.jpg"
+  },
+  "MK270": {
+    "name": "Салат «Санат»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3864-3435-4362-b263-323864303832/6c317b8c7fa854460552.png"
+  },
+  "MK271": {
+    "name": "Салат «Греческий»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3064-6465-4233-b162-333438643862/e0bd76f2668ad2f65c23.jpg"
+  },
+  "MK272": {
+    "name": "Салат «Восток»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3762-3535-4536-a366-353161643139/e818e553024c99bd04a9.jpg"
+  },
+  "MK273": {
+    "name": "Салат «Цезарь»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6336-3131-4439-a563-636565333439/0ae6f59e46b8461a5be8.jpg"
+  },
+  "MK274": {
+    "name": "Салат «Ачичук»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6531-3161-4338-b563-373962303136/247923b43920a33cd247.jpg"
+  },
+  "MK275": {
+    "name": "Шурпа со стручковой фасолью",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6530-3138-4535-a164-653430333931/5fdbb2af7ca9d531e348.jpg"
+  },
+  "MK276": {
+    "name": "Кеспе из конины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3731-3034-4865-b033-653765353135/151bbb110503283c848e.png"
+  },
+  "MK277": {
+    "name": "Мастава с жугерек",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3366-6564-4162-b761-343566623162/06acce181d393ea1d27d.jpg"
+  },
+  "MK278": {
+    "name": "Мошава",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6534-6661-4239-b864-633338656633/8bc6c9cef9bb899491bd.jpg"
+  },
+  "MK279": {
+    "name": "Лагман по-узбекски",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6435-3533-4766-b366-363130323464/9bacbcdf8267890d871c.jpg"
+  },
+  "MK280": {
+    "name": "Шурпа по-узбекски",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6238-3830-4332-b934-663833323861/ca3c0b1536283cc7e93f.jpg"
+  },
+  "MK281": {
+    "name": "Нарын",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3764-3861-4066-b162-623631323262/fe7b1f81ab51407bbf49.jpg"
+  },
+  "MK282": {
+    "name": "Чучвара шурпа",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6264-3565-4166-b534-353438633831/f717d27460b3951d9ba6.jpg"
+  },
+  "MK283": {
+    "name": "Угра ош",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6136-6565-4463-a161-333862383561/b21d4963721faa604485.jpg"
+  },
+  "MK284": {
+    "name": "Чечевичный суп",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3238-3166-4633-a363-376636306333/ef0675f0f31420c7e56f.jpg"
+  },
+  "MK285": {
+    "name": "Балык шурпа",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3134-6264-4637-b237-353839303664/7db134d895b7da61be08.jpg"
+  },
+  "MK286": {
+    "name": "Сутли товук",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6330-3464-4236-b036-353234623134/79c4cea52f741e8217ac.jpg"
+  },
+  "MK287": {
+    "name": "Сазан «Гулистан»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3038-3763-4934-a365-336636626365/66a45710212964b6cf4d.jpg"
+  },
+  "MK288": {
+    "name": "Казан кебаб из говядины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6635-6336-4433-a364-656336666331/7783abe9c6aa5be4a736.jpg"
+  },
+  "MK289": {
+    "name": "Казан кебаб по-узбекски",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6266-3734-4565-a635-366233326361/d982f533210203f5d807.jpg"
+  },
+  "MK290": {
+    "name": "Говядина фри с овощами",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6434-3939-4536-b531-623237393863/7035fad4220c34caf435.jpg"
+  },
+  "MK291": {
+    "name": "Острая курица с арахисом",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3337-6364-4535-b563-316136623966/e029691e04e5973c50b0.jpg"
+  },
+  "MK292": {
+    "name": "Мясные шарики с рисом",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6263-3730-4365-a663-643134313634/6432abb051f6c5e40a28.png"
+  },
+  "MK293": {
+    "name": "Манты «Афсона»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6630-6238-4634-a362-376633376136/4a681a2b190fdd64ac66.jpg"
+  },
+  "MK294": {
+    "name": "Карын сай",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6434-3465-4635-b666-313731623961/24e05fe448fa0a8bc396.jpg"
+  },
+  "MK295": {
+    "name": "Каурма чучвара",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3863-3465-4161-b631-656633366239/2cd3f74d6b9cc68b878a.png"
+  },
+  "MK296": {
+    "name": "Манты каурма с мясом",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6636-3063-4639-b732-666330353864/6517a3d8d33251d1d72b.jpg"
+  },
+  "MK297": {
+    "name": "Манты с мясом",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3730-3964-4633-b066-666566393565/f40c0fc8e0cd0a013edc.jpg"
+  },
+  "MK298": {
+    "name": "Манты с тыквой",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3561-3932-4762-b037-393837393463/eec4883944ae10da4838.jpg"
+  },
+  "MK299": {
+    "name": "Манты микс",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3539-3631-4565-b561-313437396463/e621782e132603ea116b.jpg"
+  },
+  "MK300": {
+    "name": "Бешбармак из конины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6539-6634-4038-a165-643139613464/0fe92920c1f01ca86947.jpg"
+  },
+  "MK303": {
+    "name": "Долма",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6236-6666-4731-b662-326437633366/b083c126d5ba06d1b633.jpg"
+  },
+  "MK304": {
+    "name": "Курица на огне с рисом",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3139-6564-4536-b764-343833616563/41105d38347bbb749abb.jpg"
+  },
+  "MK305": {
+    "name": "Сатлама",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3438-6637-4765-a138-306534663339/8efb27c855582096f0f2.jpg"
+  },
+  "MK306": {
+    "name": "Куырдак «Афсона»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3339-3062-4336-b036-633631396261/efa3a3bca00859e707f1.jpg"
+  },
+  "MK307": {
+    "name": "Лагман сомян",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3835-3139-4365-b761-616636623738/d8b12deb66b5e2e3fe3b.png"
+  },
+  "MK308": {
+    "name": "Лагман суйру",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3137-3730-4663-b736-323637376539/26c5a9474e62bd7a6119.png"
+  },
+  "MK309": {
+    "name": "Лагман гуйру",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3466-3834-4131-b035-343832663637/062d0c01c223ed1fd7fb.jpg"
+  },
+  "MK310": {
+    "name": "Лагман каурма",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3031-3137-4563-a635-386361353334/6df2557a1d6e9a58229a.png"
+  },
+  "MK311": {
+    "name": "Шашлык по-намангански",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3334-6232-4262-b332-383464613630/0f7967f99e38194f9b0a.jpg"
+  },
+  "MK312": {
+    "name": "Шашлык аччик кебаб",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6264-3834-4162-a436-313461396262/02dcbd57b066324b120c.jpg"
+  },
+  "MK313": {
+    "name": "Стейк из семги",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6333-6165-4230-a438-613561326164/7ef3471bd9405f875232.jpg"
+  },
+  "MK314": {
+    "name": "Люля кебаб из курицы",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3439-3332-4466-a134-356466623239/f0b44af009f3c3097f89.jpg"
+  },
+  "MK315": {
+    "name": "Люля кебаб из баранины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3432-3434-4234-a335-353034333166/ea42050abe906f076235.jpg"
+  },
+  "MK316": {
+    "name": "Шашлык из корейки баранины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3431-3234-4535-b232-643036333836/8412bf13855b8c3d8dfe.jpg"
+  },
+  "MK317": {
+    "name": "Рулет кебаб из говядины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6432-6666-4466-b634-383335353138/6981ae300c1a1c4b9058.jpg"
+  },
+  "MK318": {
+    "name": "Шашлык из баранины",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3737-6564-4365-b661-346437353438/ec383da3fe9dc3cfdcab.jpg"
+  },
+  "MK319": {
+    "name": "Шашлык из курицы",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6462-6131-4537-b865-373039313766/14bee008183e60058561.jpg"
+  },
+  "MK320": {
+    "name": "Чикен бургер",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6533-3733-4763-b164-383533633962/b805dad11b9853a08348.jpg"
+  },
+  "MK321": {
+    "name": "Гамбургер",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6363-6464-4133-a163-643734393835/8e84dd7f517e5d52e8bd.jpg"
+  },
+  "MK322": {
+    "name": "Чизбургер с сырном соусе",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3431-6138-4531-b532-653037613862/b08f241d1061ea61facc.jpg"
+  },
+  "MK323": {
+    "name": "Пицца «Маргарита»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3465-3038-4638-a565-636164663439/7ed137a214fe3d291b3f.jpg"
+  },
+  "MK324": {
+    "name": "Пицца пепперони",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3161-3736-4361-b837-346330343364/7f63543012ecf694dcca.png"
+  },
+  "MK325": {
+    "name": "Мангал ассорти",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3432-3962-4630-a634-343838356635/e89d0196e581ecd075b4.png"
+  },
+  "MK326": {
+    "name": "Хан-плов",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6232-3961-4135-a338-393735326232/37036de1d2db02905a9d.jpg"
+  },
+  "MK327": {
+    "name": "Бешбармак на 4х",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6136-3331-4537-b763-363861616261/1248b4516e6cc187800e.jpg"
+  },
+  "MK328": {
+    "name": "Дапанджи «Афсона»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3838-6361-4934-a630-316264663865/dde73dc206ae6da1a74f.jpg"
+  },
+  "MK329": {
+    "name": "Мангал сет «Ташкент»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6138-3938-4536-b036-316435623039/88e0596b6bc8cae3925e.jpg"
+  },
+  "MK330": {
+    "name": "Мангал сет «Тамерлан»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3164-6232-4130-a335-623036313537/557721ca6ad17d2e3856.jpg"
+  },
+  "MK331": {
+    "name": "Мангал сет «Учкудук»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3137-3066-4237-a235-303935616532/199d611b0222d75f185e.jpg"
+  },
+  "MK332": {
+    "name": "Чебуреки в ассортименте",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6534-6532-4634-b532-363139316234/d414ec2222b5877c34b7.jpg"
+  },
+  "MK333": {
+    "name": "Самса с тыквой",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3562-3766-4833-b538-633935656561/212291f9a60fa7735741.jpg"
+  },
+  "MK334": {
+    "name": "Нан-дастархан",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3435-6439-4737-a161-643738363365/609765cde70c319b4f9f.jpg"
+  },
+  "MK335": {
+    "name": "Самса курицей и сыром",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3035-3132-4331-a361-653032396133/6af492a1ed61b3ff2349.jpg"
+  },
+  "MK336": {
+    "name": "Гуштли-нон",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6330-6366-4762-b337-386166343664/4756a1ff01ca790a3a1e.png"
+  },
+  "MK337": {
+    "name": "Баурсаки",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6632-3131-4631-b862-333335376130/134afce96911cfa9e367.jpg"
+  },
+  "MK338": {
+    "name": "Узбекская лепешка",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3962-6366-4230-b131-346166376330/8485fb1f4988f1a424be.jpg"
+  },
+  "MK339": {
+    "name": "Самса ассорти",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6434-3363-4335-a430-633130343734/1cd621ef68cf0e0c9e79.jpg"
+  },
+  "MK340": {
+    "name": "Самса с мясом",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3164-3664-4330-b639-623462303939/a443b5975f2133f9ed5e.jpg"
+  },
+  "MK341": {
+    "name": "Хачапури по-аджарски",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3165-6462-4235-b632-336362613835/02a168df5e7dfe80bab1.jpg"
+  },
+  "MK342": {
+    "name": "Чебурек с мясным фаршем",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6433-6565-4139-a430-343631626666/7132746a85437ed94202.jpg"
+  },
+  "MK343": {
+    "name": "Шампиньоны на углях",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3433-6138-4431-a465-396337613938/9708826be90ddd131858.jpg"
+  },
+  "MK344": {
+    "name": "Рис",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3666-3766-4134-a333-386632376436/4cbbc7d32d529c5da4d5.jpg"
+  },
+  "MK345": {
+    "name": "Овощи на мангале",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3937-6433-4539-b930-326562623630/687ac37a0c5fdb7cef73.png"
+  },
+  "MK346": {
+    "name": "Картофель фри",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6135-3239-4362-b534-646334366634/2d46da6a45a2f540db77.png"
+  },
+  "MK347": {
+    "name": "Картофельные дольки",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3339-3161-4235-b339-666163643264/cd3a4870df90001d7614.png"
+  },
+  "MK348": {
+    "name": "Багет деревенский",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6461-3036-4536-b762-366235313738/7e4b0a62cdbf21509b16.jpg"
+  },
+  "MK349": {
+    "name": "Пирожное бисквитно-ягодный",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3166-6365-4962-b965-666238636363/e872e50d7eb8a79033bb.jpg"
+  },
+  "MK350": {
+    "name": "Пирожное «Наполеон»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3064-6265-4132-b861-666666376161/d00e4d49f99cd7d8e4fe.jpg"
+  },
+  "MK351": {
+    "name": "Пирожное «Медовик»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6262-3333-4734-b466-636461336361/2e6198f42d14ae7c5142.jpg"
+  },
+  "MK352": {
+    "name": "Чизкейк «Актобе»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3439-3532-4537-a338-333233373031/e2368835f403514a5404.jpg"
+  },
+  "MK353": {
+    "name": "Маленькая плитка с орехами",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6261-3330-4830-b233-626531366263/d66b9ee2e68885cc882c.jpg"
+  },
+  "MK354": {
+    "name": "Дубайский шоколад в капсуле",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3765-3837-4564-b464-613335623866/75ec4253b10c75bdfeda.jpg"
+  },
+  "MK355": {
+    "name": "Дубайский шоколад",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3036-3330-4733-b735-313164363966/d5e83301714a5d50f489.jpg"
+  },
+  "MK356": {
+    "name": "Жент «Афсона»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3332-3666-4531-a138-643261643462/adf5087ee9347cf964e4.jpg"
+  },
+  "MK357": {
+    "name": "Жент «Афсона»",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3635-6662-4236-b032-316465653937/90d8e48cbbc44c17dcdd.jpg"
+  },
+  "MK358": {
+    "name": "Пахлава фисташковая",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6264-6232-4165-b664-366231663631/d169d1f2aceb0b53a862.jpg"
+  },
+  "MK359": {
+    "name": "Пахлава фисташковая",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6264-6232-4165-b664-366231663631/d169d1f2aceb0b53a862.jpg"
+  },
+  "MK360": {
+    "name": "Пахлава грецкий орех",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6662-3364-4432-b661-306137633261/0cf9e543ab109747083c.jpg"
+  },
+  "MK361": {
+    "name": "Пахлава грецкий орех",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6662-3364-4432-b661-306137633261/0cf9e543ab109747083c.jpg"
+  },
+  "MK362": {
+    "name": "Пахлава шобиет",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3237-6436-4964-a166-333166656435/033c8e6e634358944b48.png"
+  },
+  "MK363": {
+    "name": "Пахлава шобиет",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3237-6436-4964-a166-333166656435/033c8e6e634358944b48.png"
+  },
+  "MK364": {
+    "name": "Пахлава ассорти",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6331-6163-4134-b864-616161353766/005634d0f326e337ed08.jpg"
+  },
+  "MK365": {
+    "name": "Сладости к чаю по-казахски",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6335-3131-4464-b033-343761623132/9129892ad7cb2974beea.png"
+  },
+  "MK366": {
+    "name": "Ассорти из орехов и сухофруктов",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3232-3963-4338-b536-383861383639/23859e7e3198430bab5b.png"
+  },
+  "MK367": {
+    "name": "Восточные сладости",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3130-6432-4538-a434-333162356132/9811eed93d82a639a96e.png"
+  },
+  "MK368": {
+    "name": "Балиш-малыш с курицей",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3037-3936-4539-b566-363864383236/a71df3216bda1252c982.jpg"
+  },
+  "MK369": {
+    "name": "Киндер люля из курицы",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6266-3863-4635-b830-386563363266/5969f9a3052f42936c52.jpg"
+  },
+  "MK370": {
+    "name": "Супчик куриный с фрикадельками",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3436-3535-4962-b136-383931633835/ea565d24fe488e394fcb.jpg"
+  },
+  "MK371": {
+    "name": "Пюре с куриными котлетами",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3439-3664-4866-a634-616439323166/fdea5ae8beff9d388d90.jpg"
+  },
+  "MK372": {
+    "name": "Детский чикен бургер",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3338-6161-4464-a264-613465613066/a9f2c296bb8d2492e251.jpg"
+  },
+  "MK373": {
+    "name": "Лимонад мохито",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3532-3531-4461-a333-653530633133/9ca9302511e0c250d04c.jpg"
+  },
+  "MK374": {
+    "name": "Лимонад манго-маракуйя",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3862-6134-4365-a239-323533633036/ac8232190e19f8b76f8f.jpg"
+  },
+  "MK375": {
+    "name": "Лимонад смородина-яблоко",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3834-6430-4630-b261-636637326464/a1e11f06bc2e691f4ab0.png"
+  },
+  "MK376": {
+    "name": "Лимонад смородина-яблоко",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3834-6430-4630-b261-636637326464/a1e11f06bc2e691f4ab0.png"
+  },
+  "MK377": {
+    "name": "Лимонад гранат-яблоко",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6366-3363-4535-a137-343431623133/8ebdf4d9e9f237cf8b61.png"
+  },
+  "MK378": {
+    "name": "Лимонад виноград-алоэ",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3364-3834-4163-b332-333230396264/9fcd34f027615ff6be7e.png"
+  },
+  "MK379": {
+    "name": "Лимонад киви-яблоко",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3333-6237-4135-a265-623366653565/219b1c0e7d7e3d22c1ee.jpg"
+  },
+  "MK380": {
+    "name": "Бонаква б/г",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6134-3735-4630-a633-323963383831/09a15a3eb66dac5accd3.jpg"
+  },
+  "MK381": {
+    "name": "Бонаква с/г",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6163-3739-4430-b039-633536373661/170376c01946c80af99e.jpg"
+  },
+  "MK382": {
+    "name": "Кока-Кола",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6436-3436-4537-b134-623765346130/f260028c41fe93c46282.jpg"
+  },
+  "MK383": {
+    "name": "Фанта 0,25",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3139-6432-4566-b964-336161363837/c9f7dd78021b38e21b2f.jpg"
+  },
+  "MK384": {
+    "name": "Спрайт",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3364-6137-4231-b832-326330326666/09d146971b4e5c42ae2d.jpg"
+  },
+  "MK385": {
+    "name": "Боржоми",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3062-3262-4762-b433-626237396535/edfe9e98363ab3e0c132.jpg"
+  },
+  "MK386": {
+    "name": "Сок апельсин",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3737-6138-4064-b931-306362343863/be29c04fbbb6cc6f83e8.jpg"
+  },
+  "MK387": {
+    "name": "Сок яблоко",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6364-3965-4365-a661-323838613436/726e243688cad802be7a.jpg"
+  },
+  "MK388": {
+    "name": "Сок персик",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3235-3632-4834-b538-373538666362/1e5fe88dc64df0b3f3c5.webp"
+  },
+  "MK389": {
+    "name": "Сок вишня",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6535-3662-4239-b863-363630363764/1200x1200nocrop.jpg"
+  },
+  "MK390": {
+    "name": "Сок ананас",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3564-6233-4435-a661-663463346538/00553bc88c8fee7af846.jpg"
+  },
+  "MK391": {
+    "name": "Компот из сухофруктов",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6232-3237-4436-b164-616365383337/502ad2139fdb4423fcb3.png"
+  },
+  "MK392": {
+    "name": "Компот ягодный",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3766-3435-4034-b361-383061393639/b7b72ee4-c178-11f1-b.webp"
+  },
+  "MK393": {
+    "name": "Морс черносмородиновый",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3438-3436-4735-a437-646338643038/b79b89decd223a7fc13e.png"
+  },
+  "MK394": {
+    "name": "Морс клюквенный",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3336-3534-4034-b063-623264346439/960e7eeaa2c83d70ca7a.jpg"
+  },
+  "MK395": {
+    "name": "Мохито классический",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3130-3034-4930-a438-653834356565/66ca6365a51dae635aa7.png"
+  },
+  "MK396": {
+    "name": "Мохито киви-маракуйя",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3931-3030-4364-a666-616436613936/027d86cfd805d8b6e9dc.png"
+  },
+  "MK397": {
+    "name": "Мохито ягодный",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6435-3834-4261-a232-393064396532/f886dd141caea6153c67.png"
+  },
+  "MK398": {
+    "name": "Айс-ти персик-манго",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3434-3531-4637-a631-616537363461/3f6b24b5b5532635df51.jpg"
+  },
+  "MK399": {
+    "name": "Айс-ти ягодный",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3437-3432-4166-b665-656461623731/e7b5c61baeecabc474ad.jpg"
+  },
+  "MK400": {
+    "name": "Айс-ти ташкентский",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3534-6562-4430-a332-336362616238/4b8100d5e8bca2bf68a3.jpg"
+  },
+  "MK401": {
+    "name": "Айран узбекский",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild6662-6335-4230-b632-323331333732/09cd147468992386d963.png"
+  },
+  "MK402": {
+    "name": "Айран турецкий",
+    "restaurant": "AFSONA",
+    "url": "https://static.tildacdn.pro/tild3434-3165-4865-b566-633437633232/b2f08cfcfde3b6d06b36.png"
+  },
+  "MK406": {
+    "name": "Завтрак драники с лососем",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3830-3233-4366-b365-616461343632/d551c177fc671730a47a.png"
+  },
+  "MK407": {
+    "name": "Завтрак «Номад»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3866-3365-4365-b532-393033336332/2a1c914de6f57f57ded7.png"
+  },
+  "MK408": {
+    "name": "Омлет классический",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6633-6232-4439-b862-396563336236/___-_2026-11-18T1744.png"
+  },
+  "MK409": {
+    "name": "Омлет с грибным соусом",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3638-3435-4562-b666-643163396465/___-_2026-11-18T1653.png"
+  },
+  "MK410": {
+    "name": "Омлет с сыром",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6130-6535-4534-a238-313337633033/___-_2026-11-18T1535.png"
+  },
+  "MK411": {
+    "name": "Прованс",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3765-6661-4332-b562-653538623365/___-_2026-11-18T1045.png"
+  },
+  "MK412": {
+    "name": "Завтрак «Карши»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3337-3036-4132-b130-626361333231/___-_2026-11-18T1041.png"
+  },
+  "MK413": {
+    "name": "Завтрак «Чирчик»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3634-3663-4639-b066-323134376564/___-_2026-11-18T1100.png"
+  },
+  "MK414": {
+    "name": "Завтрак «Фитнес»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6662-3431-4234-b035-663762383237/___-_2026-11-18T1054.png"
+  },
+  "MK415": {
+    "name": "Рисовая каша",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3462-6138-4465-b638-306562326332/4ef6baf4a8da1339de6a.png"
+  },
+  "MK416": {
+    "name": "Овсяная каша",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3934-6530-4335-b463-356232363336/ac132d52285136e8bed8.png"
+  },
+  "MK417": {
+    "name": "Мини сырники",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3733-6538-4830-a565-616466303336/347f6d1a786a7553df89.png"
+  },
+  "MK418": {
+    "name": "Вафли с шоколадным соусом",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3264-3737-4332-b939-643161666335/4f058c9d9ec6fa337d59.png"
+  },
+  "MK419": {
+    "name": "Сырники",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6438-3338-4439-a631-323539393962/___-_2026-11-20T1416.png"
+  },
+  "MK420": {
+    "name": "Кесадилья с курицей",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3332-3832-4164-a132-646535313732/___-_2026-10-07T0536.png"
+  },
+  "MK421": {
+    "name": "Фэмили ролл",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6365-3961-4835-b733-386534623035/___-_2026-10-07T0537.png"
+  },
+  "MK422": {
+    "name": "Закуска чикен барбекю",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6335-3932-4336-a437-646236666265/___-_2026-10-07T0539.png"
+  },
+  "MK423": {
+    "name": "Криспи чикен бургер",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3630-6630-4030-b937-653839633731/___-_2026-10-07T0541.png"
+  },
+  "MK424": {
+    "name": "МИКС БУРГЕР",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3366-3538-4233-a665-623564316530/aaede1a606dacf9d28dc.png"
+  },
+  "MK425": {
+    "name": "КЛАБ СЭНДВИЧ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3639-3435-4865-b962-343864303538/576c6f6f86ce42e71c32.png"
+  },
+  "MK426": {
+    "name": "Чизбургер",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6638-3062-4232-a334-666437303339/___-_2026-10-07T0547.png"
+  },
+  "MK427": {
+    "name": "Салат «Греческий»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3265-6533-4466-b833-663138643536/___2.png"
+  },
+  "MK428": {
+    "name": "Салат «Ачичук»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3066-6438-4664-a232-333362646165/37971d95c90978ab4ca4.png"
+  },
+  "MK429": {
+    "name": "Салат со свеклой и апельсином",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3239-3939-4139-a639-633362666361/___4.png"
+  },
+  "MK430": {
+    "name": "Салат «Цезарь»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6336-3630-4531-b939-333763633562/___-_2026-10-06T1922.png"
+  },
+  "MK431": {
+    "name": "Салат с баклажаном и ростбифом",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3266-6561-4132-a464-353937303433/___-_2026-10-06T1933.png"
+  },
+  "MK432": {
+    "name": "Салат из свеклы",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3166-6133-4461-b536-313235636265/2d2d7baf23829ac0afa0.png"
+  },
+  "MK433": {
+    "name": "Салат с хрустящей курицей",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3933-3566-4237-b063-363466386537/f6decd548f37c79f3985.png"
+  },
+  "MK434": {
+    "name": "Зеленый салат с лососем",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6635-6636-4961-a532-323366373261/b8c2b547431fbc23b23b.png"
+  },
+  "MK435": {
+    "name": "Уха по-фински",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6231-3036-4630-b636-616330666536/___-_2026-10-06T1935.png"
+  },
+  "MK436": {
+    "name": "Шорпа узбекская",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6134-6631-4264-b962-363665323266/___-_2026-10-06T1937.png"
+  },
+  "MK437": {
+    "name": "Куриный суп",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3237-3339-4166-b265-366137366566/___-_2026-11-23T1410.png"
+  },
+  "MK438": {
+    "name": "Крем суп из чечевицы",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3064-3235-4830-b432-383534656465/___-_2026-10-06T1946.png"
+  },
+  "MK439": {
+    "name": "Борщ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3463-3737-4134-b734-353164663063/a987588543f04997478e.png"
+  },
+  "MK440": {
+    "name": "Чучвара",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3737-6135-4635-b031-663763353966/b1bec916f35cd5421710.png"
+  },
+  "MK441": {
+    "name": "Том ям",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3730-3962-4630-b562-306465663061/f6c93b0a13713b4e5b80.png"
+  },
+  "MK442": {
+    "name": "Кеспе из конины",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6337-6539-4662-b834-636562623963/71dd618f986d75604240.png"
+  },
+  "MK443": {
+    "name": "Рамен со шницелем",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6336-3530-4234-b734-636666383135/___-_2026-11-20T1842.png"
+  },
+  "MK444": {
+    "name": "Оджахури с курицей",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6363-3431-4335-b239-353430303539/04a681f237663557cd20.jpg"
+  },
+  "MK445": {
+    "name": "Плов",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3531-6333-4864-b063-346531373030/___-_2026-11-23T1448.png"
+  },
+  "MK446": {
+    "name": "Куырдак",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6633-6662-4065-a236-303234366632/202bc2f008013ffdc7e8.png"
+  },
+  "MK447": {
+    "name": "Бешбармак 1 персона",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3932-3430-4634-a536-646134383638/6fdb1d5a-c629-11f1-9.webp"
+  },
+  "MK448": {
+    "name": "Чикен гриль",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6438-3331-4633-b433-643865333838/ef3f7854a807ba2e5a89.png"
+  },
+  "MK449": {
+    "name": "ТЕЛЯТИНА В СЛИВОЧНОМ СОУСЕ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3833-6531-4764-b936-613966623663/photo.png"
+  },
+  "MK450": {
+    "name": "Оджахури с говядиной",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3538-3864-4565-b865-656130386135/12a95713889190529647.png"
+  },
+  "MK451": {
+    "name": "ТИБЯН ДЖИ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3134-3265-4566-b232-353865653366/nbzy_lb.png"
+  },
+  "MK452": {
+    "name": "Спагетти болоньезе",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3338-6634-4132-b033-346137373661/___-_2026-10-07T0456.png"
+  },
+  "MK453": {
+    "name": "Фетучини «Альфредо»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3335-6231-4762-b964-313236626463/___-_2026-10-07T0458.png"
+  },
+  "MK454": {
+    "name": "Лагман сомян",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3937-3230-4636-b864-353134313234/___-_2026-10-07T0501.png"
+  },
+  "MK455": {
+    "name": "Лагман гуйру",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3361-3533-4437-b261-613933646435/___-_2026-10-07T0502.png"
+  },
+  "MK456": {
+    "name": "Лагман суйру",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3339-3332-4637-a266-646439653562/___-_2026-10-07T0509.png"
+  },
+  "MK457": {
+    "name": "Бешбармак на 2 персоны",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3334-3966-4362-a632-653437386465/___-_2026-10-07T0510.png"
+  },
+  "MK458": {
+    "name": "ТИБЯН РУ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3437-6664-4336-a633-326266356434/nbzy_he.png"
+  },
+  "MK459": {
+    "name": "ТОВУК САЙ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6338-3231-4661-b936-346236343530/876fd23e3223ff952266.png"
+  },
+  "MK460": {
+    "name": "ШНИЦЕЛЬ С ДОЛЬКАМИ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3632-6539-4162-b138-643961313262/813878569d6a42458bb1.png"
+  },
+  "MK461": {
+    "name": "БЕШБАРМАК ПО-КИРГИЗСКИ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3734-3164-4330-a430-363839333930/2e7480e1a9ac3f4cefba.png"
+  },
+  "MK462": {
+    "name": "НАРЫН УЗБЕКСКИЙ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3333-6136-4239-b838-356631636162/f688764391efd45f1953.png"
+  },
+  "MK463": {
+    "name": "Кавказское чуду с зеленью",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3961-3461-4366-b564-653931313461/___-_2026-10-07T0524.png"
+  },
+  "MK464": {
+    "name": "Кавказское чуду с мясом",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3961-3461-4366-b564-653931313461/___-_2026-10-07T0524.png"
+  },
+  "MK466": {
+    "name": "Жаренные манты",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3163-3734-4937-b039-336537353562/e55eb372661802eda1f9.png"
+  },
+  "MK467": {
+    "name": "Манты с мясом",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6336-6430-4063-b462-393032363963/___-_2026-10-07T0531.png"
+  },
+  "MK468": {
+    "name": "ГУЛЬХАНУМ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3164-3866-4635-a430-353064393338/___-_2026-11-23T1451.png"
+  },
+  "MK469": {
+    "name": "Самса с курицей и сыром",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3239-6666-4665-b632-356230626433/WhatsApp_Image_2026-.jpeg"
+  },
+  "MK470": {
+    "name": "САМСА С МЯСОМ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6363-6563-4438-b433-373331656236/WhatsApp_Image_2026-.jpeg"
+  },
+  "MK471": {
+    "name": "Шашлык из говяжих рулетиков",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3562-6664-4836-a536-623735666263/306e8ec353f50812694e.png"
+  },
+  "MK472": {
+    "name": "Шашлык из говядины",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6563-6566-4364-a333-636233323162/dacbb32b97e8ebe1c454.png"
+  },
+  "MK473": {
+    "name": "Шашлык из куриного бедра",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3462-3031-4531-b535-303636336239/8ad63a4610df598ef2b3.png"
+  },
+  "MK474": {
+    "name": "Шашлык из баранины",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3935-6665-4138-a532-303539353064/6e68214eafbe1f5106d5.png"
+  },
+  "MK475": {
+    "name": "Шашлык из куриных крылышек",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3561-3330-4937-a435-386163393063/00bcc07c07ccdc98c737.png"
+  },
+  "MK476": {
+    "name": "Люля кебаб из курицы",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6231-6630-4434-b463-663434306239/dc91b4ed32f04f1242ac.png"
+  },
+  "MK477": {
+    "name": "Люля кебаб из баранины",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6435-3532-4662-a166-656632666430/ae6f6b63b55396a142a2.png"
+  },
+  "MK478": {
+    "name": "Уч панжа из говядины",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3437-3963-4132-b163-363666643761/225e8e5ca3e91e38da8e.png"
+  },
+  "MK479": {
+    "name": "Поцелуй гейши",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3835-6431-4931-a163-336236633737/0b6ff43a353f8f8303fd.png"
+  },
+  "MK480": {
+    "name": "Ролл «Вулкан»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6338-6463-4164-a133-663935633861/___-_2026-10-07T0600.png"
+  },
+  "MK481": {
+    "name": "Америка",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3662-6265-4864-a337-616433323263/___-_2026-10-07T0603.png"
+  },
+  "MK482": {
+    "name": "Филадельфия",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6339-3630-4362-b232-653235306135/7bc53f97073f8965246a.png"
+  },
+  "MK483": {
+    "name": "АЛЯСКА",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6662-3465-4061-b030-643565323733/51784874d873ed2b3a04.png"
+  },
+  "MK484": {
+    "name": "Сэт «Денвер»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6635-3733-4234-b332-323964656330/0b348864b6ee87d78690.png"
+  },
+  "MK485": {
+    "name": "КАНАДА",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila6235-3737-4130-a433-643031313563/___-_2026-11-24T1230.png"
+  },
+  "MK486": {
+    "name": "Лепешка",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6363-6565-4531-a332-313835636339/___-_2026-10-07T0630.png"
+  },
+  "MK487": {
+    "name": "Хачапури по-мегрельски",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3636-3433-4062-a361-326239373863/___-_2026-10-07T0632.png"
+  },
+  "MK488": {
+    "name": "Хачапури по-аджарски",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3561-3138-4937-a131-303734336639/___-_2026-10-07T0634.png"
+  },
+  "MK489": {
+    "name": "Кроки бургер с говядиной",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3864-3039-4338-b337-663836373662/___-_2026-10-07T0612.png"
+  },
+  "MK490": {
+    "name": "МИНИ БУРГЕР С СЫРНЫМ СОУСОМ",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tila3132-3439-4031-b766-393961363839/d3039c14bf6522ebab9d.png"
+  },
+  "MK491": {
+    "name": "Чикен поп корн",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3732-3464-4533-a532-383436626333/___-_2026-10-07T0624.png"
+  },
+  "MK492": {
+    "name": "Лимонад малина-маракуйя",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6638-6535-4533-a565-306361653235/___-_2026-10-07T0704.png"
+  },
+  "MK493": {
+    "name": "Лимонад восточный мохито",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3136-3564-4931-b461-303866653963/___-_2026-10-07T0706.png"
+  },
+  "MK494": {
+    "name": "Лимонад киви-лемонграсс",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6132-3131-4262-a566-313664353465/___-_2026-10-07T0708.png"
+  },
+  "MK495": {
+    "name": "Лимонад гранат-клубника",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6165-3461-4664-a666-313739333430/a214a1644d1caf41148c.png"
+  },
+  "MK496": {
+    "name": "Coca-Cola",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6436-3436-4537-b134-623765346130/f260028c41fe93c46282.jpg"
+  },
+  "MK497": {
+    "name": "Вода Turan б/г",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3134-3065-4337-a662-656162663666/ad7fc2fc6174b189c34d.png"
+  },
+  "MK498": {
+    "name": "Сок ананас",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3564-6233-4435-a661-663463346538/00553bc88c8fee7af846.jpg"
+  },
+  "MK499": {
+    "name": "Сок апельсин",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3737-6138-4064-b931-306362343863/be29c04fbbb6cc6f83e8.jpg"
+  },
+  "MK500": {
+    "name": "Сок вишня",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6535-3662-4239-b863-363630363764/1200x1200nocrop.jpg"
+  },
+  "MK501": {
+    "name": "Сок персик",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3235-3632-4834-b538-373538666362/1e5fe88dc64df0b3f3c5.webp"
+  },
+  "MK502": {
+    "name": "Сок яблоко",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild6364-3965-4365-a661-323838613436/726e243688cad802be7a.jpg"
+  },
+  "MK503": {
+    "name": "Милкшейк «Карамелька»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3433-3036-4332-b836-653235643137/a73d161c-e991-4718-b.png"
+  },
+  "MK504": {
+    "name": "Милкшейк «Сникерс»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3030-6138-4739-a366-666130393939/___-_2026-10-07T0726.png"
+  },
+  "MK505": {
+    "name": "Милкшейк «Ягодный твист»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3461-3461-4464-a563-313637623038/3edc9ab2-4b73-488b-a.png"
+  },
+  "MK506": {
+    "name": "Коктейль «Единорог»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3363-3661-4662-b931-653635386439/20431a4e3c6018733dfb.png"
+  },
+  "MK507": {
+    "name": "Коктейль шоколадный «Орео»",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3430-3263-4536-b866-316138323330/58907e2bf381645461e6.png"
+  },
+  "MK508": {
+    "name": "Компот из сезонных ягод и фруктов 1 л",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3331-3165-4262-b432-333064393863/538df7e4dc5818b32de7.png"
+  },
+  "MK509": {
+    "name": "Компот из сухофруктов по-домашнему",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3331-3165-4262-b432-333064393863/538df7e4dc5818b32de7.png"
+  },
+  "MK510": {
+    "name": "Айран турецкий",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3032-6135-4061-a331-326264393633/79632f834fd2b310575a.png"
+  },
+  "MK511": {
+    "name": "Кумыс",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3032-6135-4061-a331-326264393633/79632f834fd2b310575a.png"
+  },
+  "MK512": {
+    "name": "Шубат",
+    "restaurant": "Afsona Family",
+    "url": "https://static.tildacdn.pro/tild3032-6135-4061-a331-326264393633/79632f834fd2b310575a.png"
+  },
+  "MK518": {
+    "name": "Ассорти «Дастур»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3439-3631-4432-b234-343964663835/bccf2bb91435c77baebb.jpg"
+  },
+  "MK519": {
+    "name": "Ассорти «Nomad»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3137-3036-4766-b738-666534643338/97e6b95640dc2ce251d1.jpg"
+  },
+  "MK520": {
+    "name": "Ассорти мясное «Саркыт»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3735-3933-4336-a461-363562313664/f5b7cc514b852adf3dfa.jpg"
+  },
+  "MK521": {
+    "name": "Ассорти овощное «Жайлау»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3966-3565-4634-b262-653564666661/247f12f70e924b001057.jpg"
+  },
+  "MK522": {
+    "name": "Ассорти соленья",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3133-3037-4565-a436-613136313464/70754350b43ce0a89218.jpg"
+  },
+  "MK523": {
+    "name": "Ассорти рыбное «Каспий»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3033-6537-4034-a366-343037333330/802f4f351b76041e839d.jpg"
+  },
+  "MK524": {
+    "name": "Жилик май",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3039-3563-4138-a334-383162306135/549b5ed752f8666ed634.jpg"
+  },
+  "MK525": {
+    "name": "Карын куырдак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3837-3963-4439-a538-626563333164/ad1c5a105bd926b4f07b.jpg"
+  },
+  "MK526": {
+    "name": "Салтанат",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3331-3735-4639-a234-333862633634/362d0c54868f2b91e92c.jpg"
+  },
+  "MK527": {
+    "name": "Салат «Дала самалы»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3134-6431-4136-b635-396562363038/30b296070cd47f931179.jpg"
+  },
+  "MK528": {
+    "name": "Салат «Шугыла»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3161-6339-4536-b233-626261663130/1ab51dbc-f781-4e26-9.png"
+  },
+  "MK529": {
+    "name": "Салат «Жайык»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6264-6363-4364-a239-376563353230/fb40b33773535cc4269a.jpg"
+  },
+  "MK530": {
+    "name": "Салат «Баянауыл»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3936-3530-4135-a236-353637616131/37b7f9e9794068db62d6.jpg"
+  },
+  "MK531": {
+    "name": "Салат «Саркыт»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6639-3265-4232-b738-336137363132/bd6899455842988f5a4f.jpg"
+  },
+  "MK532": {
+    "name": "Салат баклажан",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tila3639-3763-4664-b865-336464616561/646b7dae-c320-11f1-a.webp"
+  },
+  "MK533": {
+    "name": "Салат «Боз дала»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6235-6361-4033-a338-653265366364/f4a862eaf91e3115a069.jpg"
+  },
+  "MK534": {
+    "name": "Салат «Гулсара»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6138-6162-4130-a236-383064356336/4b3ffa30c99f33f6850f.jpg"
+  },
+  "MK535": {
+    "name": "Салат «Томирис»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3139-3430-4531-b239-363932613965/f93cf5b6e51e46fc1bdf.jpg"
+  },
+  "MK536": {
+    "name": "Салат «Коктем»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6534-3165-4464-b733-393961306461/608642a0b37f2d8726c9.jpg"
+  },
+  "MK537": {
+    "name": "Атырау балык сорпасы",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6338-6134-4236-b062-353736386631/92165e776bba9ba4c9e1.jpg"
+  },
+  "MK538": {
+    "name": "Сорпа синир с бидай",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3539-3430-4165-a365-643366623731/f817938796d5e61193d8.jpg"
+  },
+  "MK539": {
+    "name": "Сорпа из конины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6232-6435-4034-b065-383666343935/e32fef5519156ebc225a.jpg"
+  },
+  "MK540": {
+    "name": "Сорпа из баранины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3665-3235-4161-b364-383330363435/d9a29de798b6416e8169.jpg"
+  },
+  "MK541": {
+    "name": "Шипа дам",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3839-3234-4937-b038-373533343130/84d63193a0f58fc14307.jpg"
+  },
+  "MK542": {
+    "name": "Сорпа карма",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6131-3530-4432-a137-333739323834/dc4b93c7058adb319e01.jpg"
+  },
+  "MK543": {
+    "name": "Тушпара с куртом",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6164-3461-4034-b432-313961376231/69749e20cd647d0ac37c.jpg"
+  },
+  "MK544": {
+    "name": "Кеспе из курицы",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3562-3132-4233-a135-353464333965/9b421f1e45c312f746bd.jpg"
+  },
+  "MK545": {
+    "name": "Бешбармак из мясного ассорти",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3066-6363-4438-a165-633236613138/aa3ea8e4-6360-4547-8.png"
+  },
+  "MK546": {
+    "name": "Бешбармак из отварной конины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6266-3930-4134-b737-326163383032/_____.png"
+  },
+  "MK547": {
+    "name": "Бешбармак из осетрины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6430-6162-4630-a438-386365656433/_______.png"
+  },
+  "MK548": {
+    "name": "Дария дам",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3336-6133-4639-b830-353531353039/_____.png"
+  },
+  "MK549": {
+    "name": "Куырдак из рыбы с дымком",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3431-3030-4339-b038-303363323431/_____.png"
+  },
+  "MK550": {
+    "name": "Кымыз кабырга",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6231-3438-4264-b865-613062363363/a02f3721181de0e5766e.jpg"
+  },
+  "MK551": {
+    "name": "Куйрыкбасты казан тамак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3761-3439-4239-b634-376265366366/_____.png"
+  },
+  "MK552": {
+    "name": "Щи куырдак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3063-6635-4635-a162-333134616530/df372cd8908947847876.jpg"
+  },
+  "MK553": {
+    "name": "Тай кабырга",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6337-3364-4166-a532-626130626336/4b441d8b4bdeedcc2ba9.jpg"
+  },
+  "MK554": {
+    "name": "Куырдак «Дархан»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3938-3264-4436-b736-306332326637/8e5f3b97-fb52-4e18-8.png"
+  },
+  "MK555": {
+    "name": "Куырдак «Асжал»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3239-3566-4838-a332-366330626331/dfc9c961ad10ff719f34.jpg"
+  },
+  "MK556": {
+    "name": "Казы кут",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3832-3630-4231-b032-653639376665/_____.png"
+  },
+  "MK557": {
+    "name": "Бужы",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3161-3833-4566-a261-346432363531/62d467782007a6230623.jpg"
+  },
+  "MK558": {
+    "name": "Куырдак «Манас»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3565-6661-4633-b565-616333376633/58fd3b6d765f0fb25a3a.jpg"
+  },
+  "MK559": {
+    "name": "Саржайлау",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6565-3834-4663-b931-356631323132/8209f9049d8053ae292e.jpg"
+  },
+  "MK560": {
+    "name": "Аскабак табак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3062-3330-4538-b934-613266303166/75ce92610b0c50c7a02c.jpg"
+  },
+  "MK561": {
+    "name": "Авторские манты",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3637-6133-4535-a262-383531303562/3c48c47a8a01df0d8905.jpg"
+  },
+  "MK562": {
+    "name": "Коныр ас",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3530-3836-4334-b939-636163393934/____.png"
+  },
+  "MK563": {
+    "name": "Каспий",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6164-3834-4533-a432-616266653765/5bff62a20488f6223ed6.jpg"
+  },
+  "MK564": {
+    "name": "Тай куырдак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3039-6466-4534-b636-313837636537/14ac9d717c41f308e594.jpg"
+  },
+  "MK565": {
+    "name": "Камбар ет",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6437-3966-4663-b335-663933326461/_____.png"
+  },
+  "MK566": {
+    "name": "Нан салма с куырдак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3961-3834-4364-a632-363334623835/89193a4771fe736d99e0.jpg"
+  },
+  "MK567": {
+    "name": "Ет береке",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3435-3161-4034-a362-633834653639/_______.png"
+  },
+  "MK568": {
+    "name": "Калкатай",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3834-3933-4236-b934-306237356531/_____.png"
+  },
+  "MK569": {
+    "name": "Кумыранын купиясы",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3136-3230-4535-a639-376436613339/037b51cd4b9353255636.jpg"
+  },
+  "MK570": {
+    "name": "Комбе ет кабырга",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6232-6364-4962-a133-623531623533/7eb21fa0b18773766f73.jpg"
+  },
+  "MK571": {
+    "name": "Култегин",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6562-6431-4466-a334-373262333565/1f2854c8cf3cbfada11f.png"
+  },
+  "MK572": {
+    "name": "Мясо маринованное в шубате",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3931-3636-4333-b636-653038646539/74fa05b7da489c3a540d.jpg"
+  },
+  "MK573": {
+    "name": "Вырезка гриль",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3038-6466-4339-b466-333963323530/49ff2ae6627805713144.jpg"
+  },
+  "MK574": {
+    "name": "Шашлык из ягненка",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6166-3831-4338-a463-373261653133/58c9b0a13d46a5fba655.jpg"
+  },
+  "MK575": {
+    "name": "Дала таны",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3639-3164-4534-b834-303162343366/36cf0c05aa3dc2335957.jpg"
+  },
+  "MK576": {
+    "name": "Балсуйек медальоны",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3461-3939-4935-a131-323739366661/_1000x1000_5.jpg"
+  },
+  "MK577": {
+    "name": "Жеруйык",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3765-6563-4438-b832-316233303237/d3e6fa1126b30f16557b.jpg"
+  },
+  "MK578": {
+    "name": "Шашлык из говядины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tila3261-3039-4535-b430-663235343864/___-_2026-11-17T1429.png"
+  },
+  "MK579": {
+    "name": "Шашлык из конины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6166-3334-4136-b533-373130323133/da3cfcd9e4a2bb6050de.jpg"
+  },
+  "MK580": {
+    "name": "Шашлык из рубленной баранины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6363-3931-4235-a631-653731623130/2eb2c8aceebd54fe8d99.jpg"
+  },
+  "MK581": {
+    "name": "Тавук пирзала",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6336-6630-4635-b035-323632393633/8a93ce84efdc655f6445.jpg"
+  },
+  "MK582": {
+    "name": "Шашлык адана",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6639-6365-4432-b838-656136343934/e8328ed797bfd308f238.jpg"
+  },
+  "MK583": {
+    "name": "Пиде кушбаши",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3439-6432-4139-b831-363363383438/2e598e94d436f4dc99ff.jpg"
+  },
+  "MK584": {
+    "name": "Гювеч с говядиной",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6264-3433-4535-a530-333436313831/9f559a1e1b801a267779.jpg"
+  },
+  "MK585": {
+    "name": "Пиде с сыром",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6437-3234-4165-a334-336664613036/____.png"
+  },
+  "MK586": {
+    "name": "Тавук шашлык",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3231-3436-4365-b032-616165633364/2430d1c17b1cefc3410b.jpg"
+  },
+  "MK587": {
+    "name": "Гювеч люля",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3737-3862-4830-b462-376434363964/88af8db86e313368b5c1.jpg"
+  },
+  "MK588": {
+    "name": "Кос табак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6664-3762-4561-b064-653836643633/8291b55e085fe9c30a05.jpg"
+  },
+  "MK589": {
+    "name": "Шашлык баранина",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6463-6430-4333-b931-653736353837/16f9ec9ad5e3e5385cd9.jpg"
+  },
+  "MK590": {
+    "name": "Мини шашлычки баранина",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3666-6264-4562-b130-376339643832/cb0b3fc30dd079545726.jpg"
+  },
+  "MK591": {
+    "name": "Пиде с фаршем",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3361-3763-4232-b333-346530636535/c979ff8099d8f0528490.jpg"
+  },
+  "MK592": {
+    "name": "Гювеч с курицей",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3737-3862-4830-b462-376434363964/88af8db86e313368b5c1.jpg"
+  },
+  "MK593": {
+    "name": "Али назик",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3535-3464-4635-b764-356333643463/d5a72c5ab98ef902bdd3.jpg"
+  },
+  "MK594": {
+    "name": "Рулет из баранины",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3166-3135-4066-a630-623634336132/84f27893d875e7962fea.jpg"
+  },
+  "MK595": {
+    "name": "Шашлык из крылышек",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3939-3236-4434-b331-303831613931/069cf247407559bda000.jpg"
+  },
+  "MK596": {
+    "name": "Бейти кебаб",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3364-3063-4832-b131-316239306164/72d229211558bdd6c8cd.jpg"
+  },
+  "MK597": {
+    "name": "Изгара кофте",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3439-3463-4261-b962-313938363835/e384b7ee9be96b6960be.jpg"
+  },
+  "MK598": {
+    "name": "Картофельное пюре",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6537-3763-4135-b865-393764313332/d8cb3b46625c5bcc111f.jpg"
+  },
+  "MK599": {
+    "name": "Рис",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3064-3934-4234-a437-623166636536/_1000x1000.jpg"
+  },
+  "MK600": {
+    "name": "Овощи гриль",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3134-6134-4639-b461-366533386332/_1000x1000.jpg"
+  },
+  "MK601": {
+    "name": "Картофельные дольки",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6461-6263-4133-b634-326134336262/127aff802599e790a7bd.jpg"
+  },
+  "MK602": {
+    "name": "Булгур",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6236-3933-4034-b061-663130336161/608bb8d6d58822aac500.jpg"
+  },
+  "MK603": {
+    "name": "Картофель фри",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6234-3835-4264-a463-393863346134/50c505d29f88a5ccd587.jpg"
+  },
+  "MK605": {
+    "name": "Таба нан",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3136-3964-4663-b130-613338663864/a9afd53a-f275-4563-9.png"
+  },
+  "MK606": {
+    "name": "Нан шелпек иримшикпен",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3263-3563-4737-a437-393163633136/3345611aabb265498e3d.jpg"
+  },
+  "MK607": {
+    "name": "Нан шелпек туралган етпен",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3263-3563-4737-a437-393163633136/3345611aabb265498e3d.jpg"
+  },
+  "MK608": {
+    "name": "Лепешка «Саркыт»",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3866-6333-4331-b564-626337306437/2ed6ad3e-da28-45ce-b.png"
+  },
+  "MK609": {
+    "name": "Самса табак",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6165-3438-4731-b539-376233303139/327c979d4399d7849dc9.jpg"
+  },
+  "MK610": {
+    "name": "Хлебная корзина",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3430-3933-4234-b431-646431393964/b8bb39dd4a13f99751c8.jpg"
+  },
+  "MK611": {
+    "name": "Компот из копченого урюка",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3064-3636-4835-b637-366637613135/53d1546f8303d673b0a0.jpg"
+  },
+  "MK612": {
+    "name": "Компот из сезонных ягод 1 л",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3533-3731-4139-b936-386332643464/a2045036d420fa669cbc.jpg"
+  },
+  "MK613": {
+    "name": "Морс ягодный",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6532-3131-4866-a639-626462303139/b8a7426608bb34c42103.jpg"
+  },
+  "MK614": {
+    "name": "Лимонад фруктово-ягодный",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3439-6164-4231-b464-646437323466/a85019977ae058c870e6.jpg"
+  },
+  "MK615": {
+    "name": "Лимонад мохито",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6430-3364-4863-a266-353431376566/d5fca945-799f-450d-a.png"
+  },
+  "MK616": {
+    "name": "Лимонад киви-яблоко",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3735-3036-4564-a434-333930336163/aeff99691d29e1922d4c.jpg"
+  },
+  "MK617": {
+    "name": "Лимонад юдзу с мятой",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3062-3434-4833-a436-343334386532/6c2db18ad9af2f094d39.jpg"
+  },
+  "MK618": {
+    "name": "Лимонад малина-маракуйя 1 л",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3966-3561-4636-a536-376161623765/a9471357aa6ef2f5534c.jpg"
+  },
+  "MK619": {
+    "name": "Сок Пико в ассортименте",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6364-3965-4365-a661-323838613436/726e243688cad802be7a.jpg"
+  },
+  "MK620": {
+    "name": "Вода Туран с/г",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6166-3038-4837-b263-613932623939/turan_1000x1000.jpg"
+  },
+  "MK621": {
+    "name": "Боржоми",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6461-6432-4436-b066-343165653461/597618ee5a381a2d9336.png"
+  },
+  "MK622": {
+    "name": "Кока-Кола",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild3438-6135-4632-b933-643337373437/3dd957415b3df2b12dea.png"
+  },
+  "MK623": {
+    "name": "Кымыз бал 1 л",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tila3530-3533-4539-b863-333134636231/___-_2026-11-17T1456.png"
+  },
+  "MK624": {
+    "name": "Айран",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tila6562-6236-4835-b932-393462643435/08a9b6bc-a81c-11f1-8.webp"
+  },
+  "MK625": {
+    "name": "Шубат",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6237-6162-4139-b931-396631343139/61768a4d95614528d647.jpg"
+  },
+  "MK626": {
+    "name": "Салкындатылган коже",
+    "restaurant": "Sarqyt",
+    "url": "https://static.tildacdn.pro/tild6237-6162-4139-b931-396631343139/61768a4d95614528d647.jpg"
+  },
+  "MK627": {
+    "name": "Латте Ube ice",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3433-3837-4233-b938-636634633364/e407f84632c7042e68f5.jpg"
+  },
+  "MK628": {
+    "name": "Латте Ube hot",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3336-3733-4838-b236-396432316263/8d0691a3072a90db5e19.jpg"
+  },
+  "MK629": {
+    "name": "Латте Golden Coconut",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3066-3039-4233-b431-316536653234/d4b7757c81874ba2c867.jpg"
+  },
+  "MK630": {
+    "name": "Лимонад мандарин-лайм",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6439-3539-4332-b766-393534656632/b1db9b56efa58cdf161e.png"
+  },
+  "MK631": {
+    "name": "Айс ти Orange Bloom",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3064-6530-4630-b238-383438616334/404b00ab8284330652ab.png"
+  },
+  "MK632": {
+    "name": "Чай медовый инжир",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6636-3630-4461-b962-633332663561/f5239b60d90b7193aef0.png"
+  },
+  "MK633": {
+    "name": "Чай слива-тимьян",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3761-3130-4438-b362-386266653736/c7109ddd48a84da3bea3.png"
+  },
+  "MK634": {
+    "name": "Чай «Шелковый путь»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3632-3766-4932-b562-626632323030/773cd7d9f817fe0c96c4.png"
+  },
+  "MK635": {
+    "name": "Чай «Яблочный штрудель»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3064-3238-4536-a132-306134613638/362dbea387164d3535ff.png"
+  },
+  "MK636": {
+    "name": "Салат с креветками Fresh Mix",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3261-3636-4233-a637-623937333336/8de4a19090f0c4eaa283.jpg"
+  },
+  "MK637": {
+    "name": "Шницель с рисом",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6363-3763-4333-b831-326532626537/8f64c18dc0a4be22014b.jpg"
+  },
+  "MK638": {
+    "name": "Круассан «Бенедикт»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6665-6366-4661-b936-326161303664/d9b62f918b83835fe283.jpg"
+  },
+  "MK639": {
+    "name": "Фирменный завтрак",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6664-6534-4235-b763-666264306637/a600cbf477d98a9ee55f.jpg"
+  },
+  "MK640": {
+    "name": "Стрипсы",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3337-6562-4636-b665-396438646463/939b85bdcf85b291275f.jpg"
+  },
+  "MK641": {
+    "name": "Наггетсы",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6233-6338-4165-b439-613634613761/6d3cfeb944444a9658ba.jpg"
+  },
+  "MK642": {
+    "name": "Сырные палочки",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6233-6338-4165-b439-613634613761/6d3cfeb944444a9658ba.jpg"
+  },
+  "MK644": {
+    "name": "Вафли «Берри микс»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6436-3631-4438-b638-376532623565/fb08979532af71a274c7.jpg"
+  },
+  "MK645": {
+    "name": "Cheeseburger",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6566-3937-4039-b339-643664313332/8771b3bb013115a5d947.jpg"
+  },
+  "MK646": {
+    "name": "Chickenburger",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3261-3265-4965-b438-313137643734/87ce8e00451a3ea5da31.jpg"
+  },
+  "MK647": {
+    "name": "W бургер",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3633-6665-4838-b032-356132623039/b5477f750765cbb6444f.jpg"
+  },
+  "MK648": {
+    "name": "Круассан с авокадо",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6630-3263-4239-a461-653365616133/da634fcbf268ea79f5c1.jpg"
+  },
+  "MK652": {
+    "name": "Турецкий завтрак",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6430-6262-4162-b333-626239666264/e245df29702e290d33de.jpg"
+  },
+  "MK653": {
+    "name": "Менемен с моцареллой",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3237-3761-4931-b339-346135393834/a685e34b8cedb8384e73.jpg"
+  },
+  "MK654": {
+    "name": "Пельмени со сметаной",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3538-6338-4665-b731-353835343966/b029351efc0046a03e64.jpg"
+  },
+  "MK655": {
+    "name": "Бефстроганов с картофельным пюре",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3332-6138-4732-a161-313336616639/cafa6027b845ea806830.jpg"
+  },
+  "MK657": {
+    "name": "Салат Chicken Unagi",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3966-3563-4033-b439-366430613664/e42d2639a62a31682746.jpg"
+  },
+  "MK658": {
+    "name": "Сырники",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3061-6462-4336-b262-326539616431/871eec51a03f3731af1d.png"
+  },
+  "MK659": {
+    "name": "Норвежский омлет",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6231-6665-4832-a662-666361653766/6b3269049df9126102e5.png"
+  },
+  "MK660": {
+    "name": "Деревенский завтрак",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3763-3764-4336-b465-336262323033/a6ca1907e663924ca20c.png"
+  },
+  "MK661": {
+    "name": "Баварский завтрак",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6236-6531-4632-a431-343865636138/994c3abe509bdf89ef12.png"
+  },
+  "MK662": {
+    "name": "Кокосовый пудинг с чиа",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6563-3164-4031-a530-653365663134/dc7cecae0043b6ffd14a.png"
+  },
+  "MK663": {
+    "name": "Блины с ягодами",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6336-3137-4265-a239-386564356164/27fe692b9f3746196f65.png"
+  },
+  "MK664": {
+    "name": "Блины с лососем",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6239-3361-4035-b331-636333396638/8af95ccc0e641902e9b8.png"
+  },
+  "MK665": {
+    "name": "Блины с рваным мясом",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3633-3536-4163-b932-626565623237/def873adb5714e999bd7.png"
+  },
+  "MK666": {
+    "name": "Шакшука",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3833-6163-4166-b133-666237333466/e3ea711f0efba91dedeb.png"
+  },
+  "MK667": {
+    "name": "Авокадо тост",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3366-6164-4665-b338-396535666137/2862d71092e259fd1dd4.png"
+  },
+  "MK668": {
+    "name": "Каша овсяная",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6536-3635-4563-b130-383033653534/7729983d8191034e4455.png"
+  },
+  "MK669": {
+    "name": "Каша рисовая на кокосовом молоке",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6233-6264-4332-b836-616639393766/df4fa27d78f3d828bf8b.png"
+  },
+  "MK670": {
+    "name": "Вафли с бананом",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6564-3664-4039-a235-393332613033/9dddfc8821f2ab7cfa2c.png"
+  },
+  "MK671": {
+    "name": "Ролл с цыплёнком",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3065-3761-4463-b834-343534353164/4866f8b7f4e9aff7aa05.png"
+  },
+  "MK672": {
+    "name": "Сэндвич «Клаб»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6638-3538-4230-a566-623462653261/9a5370c16478396e7136.png"
+  },
+  "MK673": {
+    "name": "Сэндвич с лососем",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3365-3264-4864-a262-383266363963/8350af3fa3e8a7ea7301.png"
+  },
+  "MK674": {
+    "name": "Кесадилья с цыпленком и овощами",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3931-3534-4338-b863-626439613537/d153e12b852fb62fde9d.png"
+  },
+  "MK675": {
+    "name": "«Цезарь» с креветками",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6338-6336-4761-a362-313533366531/2c85960edb44e294d137.png"
+  },
+  "MK676": {
+    "name": "Салат с печёной свеклой",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3239-6134-4161-b237-373330663266/f82d0e83d2ad83e4eb1f.png"
+  },
+  "MK677": {
+    "name": "«Цезарь» с курицей",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3233-6233-4335-b738-613136303762/db752f6d518ff9212967.png"
+  },
+  "MK678": {
+    "name": "Греческий",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6461-6133-4135-a338-393238313966/2d50acfdbb1c2e2c6e6f.png"
+  },
+  "MK679": {
+    "name": "Поке боул с цыплёнком",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3031-6136-4536-a331-623137663739/6dc4a94a390ca3b0ea35.png"
+  },
+  "MK680": {
+    "name": "Поке боул с лососем",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6334-3461-4366-b464-643037343766/e6b76f9d41b517d41625.png"
+  },
+  "MK681": {
+    "name": "Сырный крем-суп",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6261-3132-4432-b631-643961383065/5b68e8c89af49b17fcb7.jpg"
+  },
+  "MK682": {
+    "name": "Суп пюре из чечевицы",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3532-6336-4732-b766-323064306338/e53ebd6dab364e15dabf.png"
+  },
+  "MK683": {
+    "name": "Грибной крем-суп",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6331-6530-4038-b930-356632353137/dc434f247c102aabc496.png"
+  },
+  "MK684": {
+    "name": "Суп том ям",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3436-3630-4734-b038-303765663930/96b9c02058e4ef466289.png"
+  },
+  "MK685": {
+    "name": "Борщ",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6364-6139-4031-b034-356633666333/54d81c8df4c9e0845d49.png"
+  },
+  "MK686": {
+    "name": "Куриный суп с лапшой",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3564-6664-4439-b735-623735306639/5b6ccf76133739f9127d.png"
+  },
+  "MK687": {
+    "name": "Бифштекс с глазуньей",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3030-6566-4332-a266-613233353763/f2006f778d495cef49c0.png"
+  },
+  "MK688": {
+    "name": "Цыпленок том ям",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3338-3838-4663-a331-303265346664/6275804ce915fbe2510c.png"
+  },
+  "MK689": {
+    "name": "Куриная грудка на гриле",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3564-6166-4261-b132-643634616631/66242e97945289e66f08.png"
+  },
+  "MK693": {
+    "name": "Лапша wok с говядиной",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3938-3937-4765-b635-643165623962/6bac7b47e1922e2cb5f6.png"
+  },
+  "MK694": {
+    "name": "Лапша wok с курицей",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3762-6636-4261-a431-373134393264/4e484c9c60bbbc9449f0.png"
+  },
+  "MK695": {
+    "name": "Рис с овощами",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3065-3132-4635-a362-373336396263/4d6764bc8ccced68dd53.png"
+  },
+  "MK696": {
+    "name": "Картофельные дольки с травами",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6636-3335-4261-a661-336439373536/45a4744c4dc50bbf6837.png"
+  },
+  "MK697": {
+    "name": "Брокколи в арахисовой панировке",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6639-6130-4833-b030-616136303932/778b1155138d686de771.png"
+  },
+  "MK698": {
+    "name": "Картофельное пюре",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3065-3230-4437-a665-623333393465/829eb81880a09e888363.png"
+  },
+  "MK699": {
+    "name": "Картофель фри",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6533-3331-4366-b237-383539316434/4e154df61a08a0e7f865.png"
+  },
+  "MK700": {
+    "name": "Гренки к супу",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3063-3632-4461-b661-313466346534/72beceb290dc4aadd35c.png"
+  },
+  "MK701": {
+    "name": "Багет французский",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6532-3432-4663-a462-613866303862/a8a381febcac86808e70.png"
+  },
+  "MK702": {
+    "name": "Чиабатта ржаная",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3361-6663-4861-a134-373938383462/49cf2eb10721889a67a7.png"
+  },
+  "MK703": {
+    "name": "Тост американский",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6565-3337-4036-b966-636130346433/be9a68e4b3ced4a7f752.png"
+  },
+  "MK704": {
+    "name": "Хлеб цельнозерновой",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3135-3338-4361-a235-646561383065/28d5b501ba9d4ec28e31.png"
+  },
+  "MK705": {
+    "name": "Чизкейк «Сан-Себастьян»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3431-6338-4532-b637-363263353864/b082aea2e026d05d1a89.png"
+  },
+  "MK706": {
+    "name": "Фисташковый рулет",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3434-3934-4932-a139-393863393233/3cb03596ebbf957ed655.png"
+  },
+  "MK709": {
+    "name": "Торт «Наполеон»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3233-3065-4663-b431-373530626432/2120e6d0b6ade4e285e3.png"
+  },
+  "MK710": {
+    "name": "Торт «Медовик»",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3464-3032-4532-b239-366339613265/04ae862634d50606a070.png"
+  },
+  "MK711": {
+    "name": "Круассан с миндалем",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6261-3937-4335-b633-346163303439/4a1bfe0e247629176c25.png"
+  },
+  "MK712": {
+    "name": "Круассан с шоколадом",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3461-6262-4535-b330-393130346137/e52defa76198df8093dc.png"
+  },
+  "MK713": {
+    "name": "Круассан с сыром",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6236-3630-4737-b163-393662666636/119d1692aaadca09e17c.png"
+  },
+  "MK714": {
+    "name": "Шоколад дубайский L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3763-3930-4432-a237-616437386431/43173367d52e7123738d.jpg"
+  },
+  "MK715": {
+    "name": "Шоколад дубайский S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3539-6537-4334-a233-653961623436/9c25ec1c535986bf4fd0.jpg"
+  },
+  "MK716": {
+    "name": "Шоколад Angel Hair",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3033-3238-4261-b663-313861623039/ac3cb921d0790b5ed405.jpg"
+  },
+  "MK717": {
+    "name": "Лимонад манго-маракуйя",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3237-6632-4438-b734-303634313038/318d23c2fa86f375956a.jpg"
+  },
+  "MK718": {
+    "name": "Морс клюквенный",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3935-6432-4530-b934-383631386562/93aa21b512ee094bba36.jpg"
+  },
+  "MK719": {
+    "name": "Мохито",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3638-3163-4435-a436-323434656661/3632a86b284c17658d7e.jpg"
+  },
+  "MK720": {
+    "name": "Фреш морковный",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3931-3030-4466-b332-343735393864/ff37335a9466e5630112.jpg"
+  },
+  "MK721": {
+    "name": "Фреш яблочный",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3037-6436-4936-b932-623232363437/31dae88520906136c9aa.jpg"
+  },
+  "MK722": {
+    "name": "Фреш апельсиновый",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6664-6237-4862-b563-353931326363/8f2afd2aeab3f4c082ad.jpg"
+  },
+  "MK723": {
+    "name": "Бамбл кофе",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3133-3735-4663-a565-373064633835/9c226d4a9d4d23342f38.png"
+  },
+  "MK724": {
+    "name": "Эспрессо тоник",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3035-6266-4265-b164-303830643965/dac089b0ac407166250c.png"
+  },
+  "MK725": {
+    "name": "Смузи манго-облепиха",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3164-6536-4437-a366-356135393961/426ceb42631fa9ec9cd8.png"
+  },
+  "MK726": {
+    "name": "Смузи фруктовый микс",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3535-6239-4132-b833-323965336335/c7b3bf56b505cb3aa780.png"
+  },
+  "MK727": {
+    "name": "Ред Булл",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3935-6335-4663-b030-336136623238/4638f26c847af70d8df7.png"
+  },
+  "MK728": {
+    "name": "Вода Туран газ",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6530-6236-4435-a263-376633636135/e5701b89aecd8d7922cb.jpg"
+  },
+  "MK729": {
+    "name": "Вода Туран негаз",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3438-3837-4336-a336-653136636638/c9543c5659ec424bb440.jpg"
+  },
+  "MK730": {
+    "name": "Вода Bon Aqua негаз",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3735-6266-4138-b937-633861666565/319a7b51dc01dab2dbd4.png"
+  },
+  "MK731": {
+    "name": "Вода Bon Aqua газ",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3735-6266-4138-b937-633861666565/319a7b51dc01dab2dbd4.png"
+  },
+  "MK732": {
+    "name": "Сок Piko яблоко",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3030-6466-4035-b166-663732663236/4589ef85255573193e57.png"
+  },
+  "MK733": {
+    "name": "Сок Piko апельсин",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6631-6134-4466-a261-616165393534/b7cc1453cb24f6c22886.png"
+  },
+  "MK734": {
+    "name": "Боржоми",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3632-6563-4133-b965-653831613563/f314e73bdc246b784062.png"
+  },
+  "MK735": {
+    "name": "Фьюз Ти",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3463-6664-4135-b236-653233346133/6b765416d6b821c5b007.jpg"
+  },
+  "MK736": {
+    "name": "Фанта",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6632-3761-4430-b762-356262393730/6294a15f462edd4865ac.png"
+  },
+  "MK737": {
+    "name": "Спрайт",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3361-6362-4663-a161-396431636639/15addfd24327d37fe77e.png"
+  },
+  "MK738": {
+    "name": "Кока-Кола",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6239-3863-4836-b563-333432333939/0d4534430db1729165c2.jpg"
+  },
+  "MK739": {
+    "name": "Сок в ассортименте",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6237-6566-4232-a463-323634663635/d4ac8ab2e45b438a3d88.png"
+  },
+  "MK740": {
+    "name": "Капучино L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6266-3364-4931-b530-396161613632/1af808ca4e700beada97.png"
+  },
+  "MK741": {
+    "name": "Капучино S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6266-3364-4931-b530-396161613632/1af808ca4e700beada97.png"
+  },
+  "MK742": {
+    "name": "Латте L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3763-6630-4564-b864-343334633831/f31914c49a085bec8778.png"
+  },
+  "MK743": {
+    "name": "Латте S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6166-3261-4330-a266-653364396136/c9191498a34ca9840f39.png"
+  },
+  "MK744": {
+    "name": "Американо L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6364-3437-4935-b134-396363346430/338ab86d0a8656d563e2.png"
+  },
+  "MK745": {
+    "name": "Американо S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6364-3437-4935-b134-396363346430/338ab86d0a8656d563e2.png"
+  },
+  "MK746": {
+    "name": "Капучино на кокосовом молоке L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6266-3364-4931-b530-396161613632/1af808ca4e700beada97.png"
+  },
+  "MK747": {
+    "name": "Капучино на кокосовом молоке S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3331-3239-4235-a632-313461306338/07a3ce3407e0279df402.png"
+  },
+  "MK748": {
+    "name": "Латте на кокосовом молоке L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6166-3261-4330-a266-653364396136/c9191498a34ca9840f39.png"
+  },
+  "MK749": {
+    "name": "Латте на миндальном молоке L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6166-3261-4330-a266-653364396136/c9191498a34ca9840f39.png"
+  },
+  "MK750": {
+    "name": "Латте на кокосовом молоке S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3763-6630-4564-b864-343334633831/f31914c49a085bec8778.png"
+  },
+  "MK751": {
+    "name": "Латте на миндальном молоке S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3763-6630-4564-b864-343334633831/f31914c49a085bec8778.png"
+  },
+  "MK752": {
+    "name": "Капучино крим L",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3331-3239-4235-a632-313461306338/07a3ce3407e0279df402.png"
+  },
+  "MK753": {
+    "name": "Капучино крим S",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6266-3364-4931-b530-396161613632/1af808ca4e700beada97.png"
+  },
+  "MK754": {
+    "name": "Раф классический",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3134-3733-4063-a235-653566363731/2c6e3ebd8fc28e6d5d85.png"
+  },
+  "MK755": {
+    "name": "Чай имбирный",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3336-3964-4037-a636-373232386661/93fd8baa2a40cf950605.png"
+  },
+  "MK756": {
+    "name": "Чай малиновый",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6231-3966-4232-b331-333230666534/927eef515ba1159b8584.png"
+  },
+  "MK757": {
+    "name": "Чай манго-маракуйя",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild3231-3838-4138-b161-393632376661/d98a0eaa6cdb79a59087.png"
+  },
+  "MK758": {
+    "name": "Чай ягодный",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6333-6562-4837-b762-373662396261/0d9e9fe3e8708590c5ad.jpg"
+  },
+  "MK759": {
+    "name": "Чай марокканский",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6131-3965-4366-b233-383764613462/e16297a9a8873f70f0e8.png"
+  },
+  "MK760": {
+    "name": "Чай облепиховый",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tild6136-6162-4631-b538-383837393161/7d774019d8353e1a55ae.png"
+  },
+  "MK761": {
+    "name": "Комбо №1 на двоих",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tila3461-3865-4235-a135-396330613661/WhatsApp_Image_2026-.jpeg"
+  },
+  "MK762": {
+    "name": "Комбо №2 с бургерами на двоих",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tila3435-3037-4565-b432-643133366365/WhatsApp_Image_2026-.jpeg"
+  },
+  "MK763": {
+    "name": "Комбо №3 с завтраками на двоих",
+    "restaurant": "Traveler's Coffee",
+    "url": "https://static.tildacdn.pro/tila6432-3938-4361-a135-303530306363/WhatsApp_Image_2026-.jpeg"
+  }
+}

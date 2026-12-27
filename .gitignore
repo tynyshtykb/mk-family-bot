@@ -1,0 +1,10 @@
+.env
+.venv/
+.voice/
+.llm/*
+!.llm/start-llm.ps1
+__pycache__/
+*.sqlite*
+.playwright-cli/
+output/
+*.log
