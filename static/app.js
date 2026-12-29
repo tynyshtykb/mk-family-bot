@@ -7,6 +7,11 @@ sessionStorage.setItem('sid',sid)
 const money = price => price.toLocaleString('ru') + ' ₸'
 const isStaff = location.pathname === '/staff'
 $(isStaff ? '#staff' : '#home').classList.add('active')
+if (!['127.0.0.1','localhost'].includes(location.hostname)) {
+  // По публичной ссылке панель и голос закрыты.
+  for (const id of ['#staff','#mic','#upload']) $(id).hidden = true
+  $('#mic').style.display = $('#upload').style.display = 'none'
+}
 function element(tag, text, className = '') {
   const el = document.createElement(tag)
   el.textContent = text

@@ -27,6 +27,9 @@ load_dotenv(ROOT / ".env")
 app = Flask(__name__, static_folder="static")
 app.config["MAX_CONTENT_LENGTH"] = 6 * 1024 * 1024
 DATABASE = ROOT / "demo.sqlite"
+# Отдельный порт для публичной ссылки. На нём доступны только чат и меню.
+PUBLIC_PORT = os.getenv("MK_PUBLIC_PORT")
+PUBLIC_PATHS = {"/", "/api/menu", "/api/chat"}
 with (ROOT / "menu.csv").open(encoding="utf-8-sig", newline="") as source:
     menu = [dict(row, price_kzt=int(row["price_kzt"])) for row in csv.DictReader(source)]
 by_id = {row["id"]: row for row in menu}
@@ -121,6 +124,12 @@ def answer(sid, event, text, channel):
 
 @app.before_request
 def local_only():
+    if PUBLIC_PORT and request.environ["SERVER_PORT"] == PUBLIC_PORT:
+        if request.path not in PUBLIC_PATHS and not request.path.startswith("/static/"):
+            abort(403)
+        if request.method == "POST" and request.headers.get("X-Demo") != "1":
+            abort(403)
+        return
     if request.path == "/whatsapp":
         return
     if request.host.split(":")[0] not in {"127.0.0.1", "localhost"} or request.headers.get("X-Forwarded-For"):
@@ -203,5 +212,6 @@ if __name__ == "__main__":
     print("MK Family http://127.0.0.1:8765", flush=True)
     if "--open" in sys.argv:
         Timer(1, webbrowser.open, args=["http://127.0.0.1:8765/"]).start()
-    serve(app, host="127.0.0.1", port=8765, threads=6)
+    listen = "127.0.0.1:8765" + (f" 127.0.0.1:{PUBLIC_PORT}" if PUBLIC_PORT else "")
+    serve(app, listen=listen, threads=6)
 
